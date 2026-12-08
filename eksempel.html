@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eksempel · Hybrid intelligens og FERC</title>
+<meta name="description" content="En underviser designer en aktivitet med FERC i Copilot.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Hanken+Grotesk:wght@400;600&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="top"><div class="in">
+<a class="brand" href="index.html">Hybrid intelligens <span>og FERC</span></a>
+<button class="burger" aria-expanded="false" aria-controls="menu">Menu</button>
+<ul class="menu" id="menu"><li><a href="index.html">Forside</a></li><li><a href="hybrid-intelligens.html">Hybrid intelligens</a></li><li><a href="ferc.html">FERC-modellen</a></li><li><a href="eksempel.html" aria-current=page>Eksempel</a></li><li><a href="moek.html">FERC på MØK</a></li><li><a href="vaerktoejer.html">Værktøjer</a></li><li><a href="teori.html">Teori</a></li><li><a href="graenser.html">Grænser</a></li><li><a href="kilder.html">Kilder</a></li></ul>
+</div></header>
+<main>
+
+<h1>Eksempel: en underviser bruger FERC</h1>
+<p class="lead">En underviser i samfundsøkonomi designer en aktivitet om BNP-faldet i 2020 med Microsoft 365 Copilot. Prompts og svar er fra en rigtig kørsel den 8. december 2026, forkortet. De håndskrevne noter er underviserens.</p>
+
+<h2>Udviklingen over tid</h2>
+<p class="prose">Aarhus Universitets modenhedsmodel beskriver en vej fra niveau 0 til 4. Formuleringerne er manifestets egne, oversat af os.</p>
+<div class="stairs"><div class="step" style="min-height:120px;border-top-color:var(--rule)"><b>Niveau 0</b>AI er irrelevant eller truende<q lang="en">“AI is irrelevant or threatening”</q></div><div class="step" style="min-height:154px;border-top-color:var(--rule)"><b>Niveau 1</b>Er det her snyd?<q lang="en">“is this cheating?”</q></div><div class="step" style="min-height:188px;border-top-color:var(--rule)"><b>Niveau 2</b>AI er legitimt, men afhænger af færdigheder<q lang="en">“AI is legitimate but skill-dependent”</q></div><div class="step" style="min-height:222px;border-top-color:var(--coral)"><b>Niveau 3</b>Samarbejde med AI er faglig ekspertise<q lang="en">“AI collaboration is professional excellence”</q></div><div class="step" style="min-height:256px;border-top-color:var(--coral)"><b>Niveau 4</b>Partnerskab mellem menneske og AI er vores identitet<q lang="en">“human–AI partnership is our identity”</q></div></div>
+<p class="note-small" style="margin-top:8px">Kilde: Center for Hybrid Intelligence (2026), <a href="https://hi-infinity.ai/hybrid-intelligence-in-education/">HI Education Manifesto</a>, Aarhus Universitet (<a href="https://hi-infinity.ai/wp-content/uploads/2026/11/2026-11-20-HI-education-Manifesto.pdf">PDF, 20. november 2026</a>). Niveauerne står på side 20.</p>
+
+<h2>Én FERC-cyklus i Copilot</h2>
+<div data-tabs>
+<div class="tabs" role="tablist"><button class="h" role="tab" data-t="1">1. Frame</button><button role="tab" data-t="2">2. Explore</button><button role="tab" data-t="3">3. Refine</button><button class="h" role="tab" data-t="4">4. Commit</button></div>
+
+<div class="paper" data-p="1"><div class="draftgrid"><div>
+<div class="who">Underviserens prompt</div>
+<p class="prompt">Jeg er underviser i samfundsøkonomi på 2. semester af markedsføringsøkonomuddannelsen. Jeg vil designe en undervisningsaktivitet på 90 minutter om BNP-faldet i Danmark i 2020 under COVID-19. Læringsmål: De studerende skal kunne vurdere to konkurrerende forklaringer på BNP-faldet og holde dem op mod forsyningsbalancen (Y + M = C + I + G + X). Rammer: 30 studerende i grupper på 4. De må bruge AI, men begrundelsen skal være deres egen. Aktiviteten handler ikke om at lære tal udenad. Succeskriterium: Hver gruppe afleverer en kort, begrundet konklusion. Giv mig to reelt forskellige forslag til aktiviteten. Beskriv kort for hvert forslag: forløbet, hvad de studerende gør, og hvor AI indgår.</p>
+</div><div style="display:flex;flex-direction:column;gap:18px">
+<div class="margin">Mål, rammer og succeskriterium står der, før AI skriver noget.</div>
+<div class="margin">Jeg skriver også, hvad det ikke handler om.</div>
+</div></div></div>
+
+<div class="paper" data-p="2" hidden><div class="draftgrid"><div>
+<div class="who">Copilots svar, forkortet</div>
+<div class="ai">
+<p><b>Forslag 1: "Hvad forklarede BNP-faldet bedst?"</b> (økonomisk mini-debat). Grupperne får tildelt enten et efterspørgselschok eller et udbudsschok, udfylder et argumentark og møder en gruppe med den modsatte forklaring. AI må bruges til at generere argumenter og foreslå modargumenter, men "AI må ikke skrive den endelige konklusion."</p>
+<p><b>Forslag 2: "Økonomiske detektiver"</b> (evidensbaseret undersøgelse). Grupperne får 8–10 spor, fx tvangslukkede restauranter, aflyste rejser og udsatte investeringer, og placerer hvert spor i forsyningsbalancen. AI bruges som "kritisk ven", der giver modargumenter.</p>
+<p><b>Min anbefaling:</b> "… ville jeg vælge forslag 2."</p>
+</div>
+</div><div style="display:flex;flex-direction:column;gap:18px">
+<div class="margin sage">To reelt forskellige forslag. Godt.</div>
+<div class="margin">Jeg bad ikke om en anbefaling. Valget er mit.</div>
+</div></div></div>
+
+<div class="paper" data-p="3" hidden><div class="draftgrid"><div>
+<div class="who">Underviserens prompt</div>
+<p class="prompt">Tak. Jeg vil ikke have din anbefaling endnu, valget træffer jeg selv. Sammenlign de to forslag punkt for punkt mod læringsmålet og succeskriteriet: Hvilke styrker og svagheder har hvert forslag? Jeg skærper samtidig to kriterier: 1) Påstande om 2020 skal kunne efterprøves i Danmarks Statistiks nationalregnskab, så de studerende arbejder med rigtige tal og ikke kun med påstande. 2) AI må gerne udfordre gruppernes vurdering, men må ikke formulere konklusionen. Lav derefter en ny version, der kombinerer sporene fra forslag 2 med konfrontationen fra forslag 1.</p>
+<div class="who">Copilots svar, forkortet</div>
+<div class="ai">
+<p>Forslag 1 "passer næsten direkte til debatformatet", men "Gruppen kan godt vinde debatten på retorik uden at have arbejdet systematisk med data." Forslag 2 giver mere evidens, men risikerer at ende i "Der var lidt af begge dele."</p>
+<p><b>Kombineret version: Data-spor og konfrontation.</b> Et dataark med C, G, I, X, M og BNP for 2019 og 2020 plus kvalitative spor. Grupperne udfylder en evidenstabel, vælger en foreløbig forklaring, beder AI om "de tre stærkeste modargumenter" og møder en anden gruppe. Modparten må kun angribe med data, nationalregnskabslogik og spor. Afleveringen har fast struktur: konklusion, evidens, modargument, endelig vurdering.</p>
+</div>
+</div><div style="display:flex;flex-direction:column;gap:18px">
+<div class="margin sage">Nyt kriterium ændrer søgefeltet: rigtige tal fra Danmarks Statistik.</div>
+<div class="margin">Copilot skriver, at det offentlige forbrug steg. Tjek i Statistikbanken, før det kommer på dataarket.</div>
+</div></div></div>
+
+<div class="paper" data-p="4" hidden><div class="draftgrid"><div>
+<div class="who">Underviserens beslutning</div>
+<p class="hand" style="font-size:30px">Jeg vælger den kombinerede version. Dataarket laver jeg selv ud fra nationalregnskabet, så tallene er kontrolleret. AI'en må være modpart, aldrig forfatter. Afleveringen vurderes på, om gruppen bruger data til at afvise den svageste forklaring.</p>
+<p class="note-small">Commit skrives af underviseren, ikke af Copilot. Teksten her er et eksempel på, hvordan den kan lyde.</p>
+</div><div style="display:flex;flex-direction:column;gap:18px">
+<div class="margin">Valg, begrundelse og ansvar på skrift.</div>
+</div></div></div>
+
+<div class="row" style="margin-top:16px"><button class="btn ghost" data-go="-1">Forrige fase</button><button class="btn" data-go="1">Næste fase</button></div>
+</div>
+
+
+<nav class="next" aria-label="Sidenavigation"><a href="ferc.html">Forrige: FERC-modellen</a><a href="moek.html">Næste: FERC på MØK</a></nav>
+</main>
+<footer><div class="in">Et site for undervisere på EA Dania om FERC-modellen. FERC er udviklet af Jacob Sherson m.fl., <a href="https://hi-infinity.ai/ferc/">Center for Hybrid Intelligence, Aarhus Universitet</a>. Tekst og eksempler på siden er skrevet til undervisningsbrug.</div></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>

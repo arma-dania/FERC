@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Værktøjer · Hybrid intelligens og FERC</title>
+<meta name="description" content="Værktøjer og ressourcer fra Center for Hybrid Intelligence, Aarhus Universitet.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Hanken+Grotesk:wght@400;600&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="top"><div class="in">
+<a class="brand" href="index.html">Hybrid intelligens <span>og FERC</span></a>
+<button class="burger" aria-expanded="false" aria-controls="menu">Menu</button>
+<ul class="menu" id="menu"><li><a href="index.html">Forside</a></li><li><a href="hybrid-intelligens.html">Hybrid intelligens</a></li><li><a href="ferc.html">FERC-modellen</a></li><li><a href="eksempel.html">Eksempel</a></li><li><a href="moek.html">FERC på MØK</a></li><li><a href="vaerktoejer.html" aria-current=page>Værktøjer</a></li><li><a href="teori.html">Teori</a></li><li><a href="graenser.html">Grænser</a></li><li><a href="kilder.html">Kilder</a></li></ul>
+</div></header>
+<main>
+
+<h1>Værktøjer fra Aarhus Universitet</h1>
+<p class="lead">Center for Hybrid Intelligence ved Aarhus Universitet har udviklet FERC og en række ressourcer. Her er det, du kan linke til. Tjekket 8. december 2026.</p>
+<div class="row filters" role="group" aria-label="Filtrér"><button aria-pressed="true" data-f="alle">Alle</button><button aria-pressed="false" data-f="ok">Kan bruges</button><button aria-pressed="false" data-f="demo">Kun demo</button><button aria-pressed="false" data-f="au">Kun AU</button></div>
+<div class="grid3" id="cards" style="margin-top:20px"><div class="card" data-k="ok"><span class="badge b-ok">Kan bruges</span><h3>FERC-siden</h3><p>Modellen, eksempler, papers og downloads.</p><a href="https://hi-infinity.ai/ferc/">Åbn FERC-siden</a></div><div class="card" data-k="ok"><span class="badge b-ok">Kan bruges</span><h3>FERC-paperet</h3><p>Den fulde artikel fra NordiCHI 2026 (PDF).</p><a href="https://hi-infinity.ai/wp-content/uploads/2026/11/3821402.3830141-6.pdf">Læs paperet</a></div><div class="card" data-k="ok"><span class="badge b-ok">Kan bruges</span><h3>HI Education Manifesto</h3><p>Forudsigelses- og dømmekraftpunkter, modenhedsmodel, øvelsesformater og læringsmål.</p><a href="https://hi-infinity.ai/hybrid-intelligence-in-education/">Læs manifestet</a></div><div class="card" data-k="ok"><span class="badge b-ok">Kan bruges</span><h3>HI Design Playbook</h3><p>Designprincipper for hybrid intelligens.</p><a href="https://hi-infinity.ai/the-hi-design-playbook/">Åbn playbooken</a></div><div class="card" data-k="ok"><span class="badge b-ok">Kan bruges</span><h3>4P Framework</h3><p>Et af centrets rammeværker.</p><a href="https://hi-infinity.ai/4p-framework/">Åbn 4P</a></div><div class="card" data-k="ok"><span class="badge b-ok">Kan bruges</span><h3>GenAI Stack</h3><p>Et af centrets rammeværker.</p><a href="https://hi-infinity.ai/genai-stack/">Åbn GenAI Stack</a></div><div class="card" data-k="ok"><span class="badge b-ok">Kan bruges</span><h3>Environmental toolbox</h3><p>Værktøjer om generativ AI's miljøaftryk.</p><a href="https://hi-infinity.ai/environmental-toolbox/">Åbn værktøjskassen</a></div><div class="card" data-k="ok"><span class="badge b-ok">Kan bruges</span><h3>Events og kurser</h3><p>Workshops og træning, også i FERC.</p><a href="https://hi-infinity.ai/events/">Se events</a></div><div class="card" data-k="demo"><span class="badge b-demo">Kun demo</span><h3>FERC-Bot</h3><p>Chatbot, der scorer hver fase og forklarer scoren. Den måler samarbejdets kvalitet, ikke svarets. Vi har ikke fundet en offentlig adgang.</p><a href="https://public.3.basecamp.com/p/ExQEV9KB7hRPaCmjv7EdJrPj">Se demovideo</a></div><div class="card" data-k="demo"><span class="badge b-demo">Kun demo</span><h3>FERC Workshop Studio</h3><p>Foreslår fem øvelser ud fra et firmanavn og guider gennem én på ca. 15 minutter.</p><a href="https://public.3.basecamp.com/p/dDXHwt7MmrbVaH6uUkCM4Kic">Se demovideo</a></div><div class="card" data-k="au"><span class="badge b-au">Kun AU</span><h3>Undervisningschatbot</h3><p>GDPR-sikker platform, hvor undervisere laver bots med QR-link. Kun for Aarhus Universitet; kontakt chi@mgmt.au.dk.</p><a href="https://cc.au.dk/clai/news/artikel/center-for-hybrid-intelligence-facilitates-teaching-chatbot-workshop-for-au-lecturers">Læs AU-nyheden</a></div></div>
+<p class="prose" style="margin-top:24px">FERC-siden nævner også et kommende FERC-modul i et "AI-kørekort" sammen med Center for IT in Development. Det er ikke udkommet endnu.</p>
+<script>
+{
+const fs=document.querySelectorAll('[data-f]');
+fs.forEach(b=>b.addEventListener('click',()=>{fs.forEach(x=>x.setAttribute('aria-pressed',x===b));document.querySelectorAll('#cards .card').forEach(c=>c.hidden=!(b.dataset.f==='alle'||c.dataset.k===b.dataset.f))}));
+}
+</script>
+
+
+<nav class="next" aria-label="Sidenavigation"><a href="moek.html">Forrige: FERC på MØK</a><a href="teori.html">Næste: Teori</a></nav>
+</main>
+<footer><div class="in">Et site for undervisere på EA Dania om FERC-modellen. FERC er udviklet af Jacob Sherson m.fl., <a href="https://hi-infinity.ai/ferc/">Center for Hybrid Intelligence, Aarhus Universitet</a>. Tekst og eksempler på siden er skrevet til undervisningsbrug.</div></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>

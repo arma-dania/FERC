@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FERC-modellen · Hybrid intelligens og FERC</title>
+<meta name="description" content="De fire faser Frame, Explore, Refine og Commit.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Hanken+Grotesk:wght@400;600&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="top"><div class="in">
+<a class="brand" href="index.html">Hybrid intelligens <span>og FERC</span></a>
+<button class="burger" aria-expanded="false" aria-controls="menu">Menu</button>
+<ul class="menu" id="menu"><li><a href="index.html">Forside</a></li><li><a href="hybrid-intelligens.html">Hybrid intelligens</a></li><li><a href="ferc.html" aria-current=page>FERC-modellen</a></li><li><a href="eksempel.html">Eksempel</a></li><li><a href="moek.html">FERC på MØK</a></li><li><a href="vaerktoejer.html">Værktøjer</a></li><li><a href="teori.html">Teori</a></li><li><a href="graenser.html">Grænser</a></li><li><a href="kilder.html">Kilder</a></li></ul>
+</div></header>
+<main>
+
+<h1>FERC-modellen</h1>
+<p class="lead">Fire faser i en fast rækkefølge. Frame og Commit ligger hos dig. Explore og Refine er en løkke, hvor AI bidrager. Klik på en fase.</p>
+<div data-tabs>
+<div class="fl" role="tablist">
+<button class="h" role="tab" data-t="f"><b>Frame</b>Sæt rammen</button><span class="c" aria-hidden="true">→</span>
+<button role="tab" data-t="e"><b>Explore</b>Udforsk</button><span class="c" aria-hidden="true">⇄</span>
+<button role="tab" data-t="r"><b>Refine</b>Forfin</button><span class="c" aria-hidden="true">→</span>
+<button class="h" role="tab" data-t="c"><b>Commit</b>Beslut</button>
+</div>
+<div class="paper panel" data-p="f"><div class="draftgrid"><div><h3>Frame</h3><p>Du formulerer din intention, før AI genererer noget: mål, målgruppe, rammer, værdier, succeskriterier og hvad opgaven ikke handler om.</p><div class="who">Eksempel på prompt</div><p class="prompt">Jeg vil designe en aktivitet på 90 minutter. Læringsmål: … Rammer: … Succeskriterium: … Den handler ikke om at lære tal udenad.</p></div><div class="margin">Fælden: at springe Frame over og lade AI'en gætte, hvad du vil.</div></div></div>
+<div class="paper panel" data-p="e" hidden><div class="draftgrid"><div><h3>Explore</h3><p>Du beder om flere reelt forskellige alternativer inden for rammen. Mindst to, så du kan sammenligne.</p><div class="who">Eksempel på prompt</div><p class="prompt">Giv mig to reelt forskellige forslag. Beskriv for hvert: forløbet, hvad de studerende gør, og hvor AI indgår.</p></div><div class="margin sage">Fælden: at bede om én løsning og så rette i den.</div></div></div>
+<div class="paper panel" data-p="r" hidden><div class="draftgrid"><div><h3>Refine</h3><p>Du vurderer alternativerne mod hinanden: styrker, svagheder, afvejninger og mangler. Derefter justerer du kriterierne til næste runde, så vurderingen ændrer søgefeltet og ikke blot pudser ét produkt.</p><div class="who">Eksempel på prompt</div><p class="prompt">Sammenlign forslagene mod læringsmålet. Jeg skærper et kriterium: … Lav en ny version, der kombinerer …</p></div><div class="margin sage">Fælden: at bede AI'en om at "gøre den bedre" uden at sige, hvad bedre betyder.</div></div></div>
+<div class="paper panel" data-p="c" hidden><div class="draftgrid"><div><h3>Commit</h3><p>Du vælger, skriver din begrundelse ned og påtager dig ansvaret. Commit skrives af dig, ikke af AI'en.</p><div class="who">Eksempel</div><p class="prompt">Jeg vælger den kombinerede version, fordi … Jeg ændrer selv … Jeg står inde for …</p></div><div class="margin">Fælden: at lade AI'ens anbefaling blive beslutningen.</div></div></div>
+</div>
+
+<h2>To-alternativ-reglen</h2>
+<div class="draftgrid" style="grid-template-columns:minmax(0,1fr) minmax(0,1fr)">
+<div class="paper"><div class="who">Ét svar</div><p class="ai">Her er en god aktivitet: grupperne debatterer, om BNP-faldet skyldtes efterspørgsel eller udbud …</p><p class="hand">Lyder fint … ?</p><p>Et enkelt, flydende svar forankrer din dømmekraft. Du skal modstå en overbevisende tekst.</p></div>
+<div class="paper"><div class="who">To svar</div><p class="ai">Forslag 1: debat mellem to forklaringer.<br>Forslag 2: grupperne arbejder som detektiver med spor.</p><p class="hand sage">1 giver stillingtagen, 2 giver evidens. Kan de kombineres?</p><p>Med to alternativer skal du vælge mellem konkurrenter. Det kan trænes.</p></div>
+</div>
+<p class="prose" style="margin-top:16px">Reglen er modellens vigtigste enkeltregel: mindst to alternativer, aldrig kritik af ét enkelt svar. Mennesker vurderer bedre ved sammenligning end i absolutte termer.</p>
+
+<h2>Ægte eller fake FERC?</h2>
+<p class="prose">Begge logs bruger FERC's ord. Kun den ene er reel FERC. Hvilken?</p>
+<div class="grid2">
+<div class="paper"><div class="who">Log A</div><p class="prompt">Frame: Målgruppen er studerende, og kriteriet er kvalitet.<br>Explore: Giv mig to alternativer.<br>Refine: Forbedr alternativ 2, så det bliver endnu bedre.<br>Commit: Jeg vælger alternativ 2, fordi det er bedst.</p><button class="btn ghost" data-g="a">Det er den ægte</button></div>
+<div class="paper"><div class="who">Log B</div><p class="prompt">Frame: 2. semester, 90 min. De skal vurdere to forklaringer mod forsyningsbalancen, ikke huske tal.<br>Explore: To reelt forskellige aktiviteter.<br>Refine: Forslag 1 tager stilling, men mangler data. Nyt krav: tal fra Danmarks Statistik. Kombinér.<br>Commit: Jeg vælger den kombinerede, men skriver selv dataarket, fordi …</p><button class="btn ghost" data-g="b">Det er den ægte</button></div>
+</div>
+<p class="hand" id="gv" aria-live="polite" style="margin-top:16px"></p>
+<p class="note-small">Konstrueret eksempel. Forskerne bag FERC-Bot så netop, at prompts uden reelt indhold, der blot efterlignede fasernes sprog, fik høje scorer.</p>
+
+<h2>Hvornår passer FERC ikke?</h2>
+<p class="prose">FERC er til opgaver, der ender i en beslutning, et produkt eller en handling: idéer, udkast, design. Til rene faktaopslag og videnstilegnelse har du brug for kildekritik, ikke hele cyklussen.</p>
+
+<h2>Udvidelser fra Aarhus Universitet</h2>
+<div class="grid3">
+<div class="card"><h3>Double FERC</h3><p>To cyklusser efter hinanden: én til at definere problemet, én til at finde løsningen.</p></div>
+<div class="card"><h3>Human Review Horizon</h3><p>Del store opgaver op i bidder, der er små nok til, at du reelt kan gennemgå dem.</p></div>
+<div class="card"><h3>Fake FERC</h3><p>At gå gennem faserne uden reel vurdering. Det er værre end at springe metoden over, fordi resultatet ser professionelt ud.</p></div>
+</div>
+<script>
+{
+const t={a:"Nej. Log A har FERC-ordene, men ingen reelle kriterier, ingen sammenligning og ingen begrundelse. Det er fake FERC.",b:"Ja. Log B har konkrete rammer, en sammenligning, et nyt kriterium og en begrundelse, du selv har skrevet."};
+document.querySelectorAll('[data-g]').forEach(b=>b.addEventListener('click',()=>{document.getElementById('gv').textContent=t[b.dataset.g]}));
+}
+</script>
+
+<div class="src">Kilde: Sherson m.fl. (2026), FERC-paperet, NordiCHI 2026 Adjunct, <a href="https://doi.org/10.1145/3821402.3830141">doi 10.1145/3821402.3830141</a>, og <a href="https://hi-infinity.ai/ferc/">hi-infinity.ai/ferc</a>.</div>
+<nav class="next" aria-label="Sidenavigation"><a href="hybrid-intelligens.html">Forrige: Hybrid intelligens</a><a href="eksempel.html">Næste: Eksempel</a></nav>
+</main>
+<footer><div class="in">Et site for undervisere på EA Dania om FERC-modellen. FERC er udviklet af Jacob Sherson m.fl., <a href="https://hi-infinity.ai/ferc/">Center for Hybrid Intelligence, Aarhus Universitet</a>. Tekst og eksempler på siden er skrevet til undervisningsbrug.</div></footer>
+<script src="assets/site.js"></script>
+</body>
+</html>
