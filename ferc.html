@@ -19,7 +19,20 @@
 <main>
 
 <h1>FERC-modellen</h1>
-<p class="lead">Fire faser i en fast rækkefølge. Frame og Commit ligger hos dig. Explore og Refine er en løkke, hvor AI bidrager. Klik på en fase.</p>
+<p class="lead">Fire faser i en fast rækkefølge. Frame og Commit ligger hos dig. Explore og Refine er en løkke, hvor AI bidrager. Se først hele forløbet, og klik dig derefter gennem faserne.</p>
+
+<section class="paper anim" id="ferc-anim" aria-label="Animation af FERC-forløbet">
+<div class="sv"><svg viewBox="0 0 1200 500" role="img" aria-label="Animation: underviseren sætter rammen, AI udforsker forslag, forslagene sammenlignes og forfines, og underviseren beslutter"></svg></div>
+<p class="cap" aria-live="polite"></p>
+<div class="row ctrl">
+<button class="btn" data-a="play">Afspil</button>
+<span class="row" role="group" aria-label="Spring til fase"><button class="sbtn" data-s="0" aria-pressed="false">Frame</button><button class="sbtn" data-s="1" aria-pressed="false">Explore</button><button class="sbtn" data-s="2" aria-pressed="false">Refine</button><button class="sbtn" data-s="3" aria-pressed="false">Commit</button></span>
+<label class="scrub"><span class="note-small">Tidslinje</span><input type="range" min="0" max="40" value="0" aria-label="Tidslinje for animationen"></label>
+</div>
+</section>
+<script src="assets/ferc-anim.js"></script>
+
+<h2>Faserne en for en</h2>
 <div data-tabs>
 <div class="fl" role="tablist">
 <button class="h" role="tab" data-t="f"><b>Frame</b>Sæt rammen</button><span class="c" aria-hidden="true">→</span>

@@ -127,3 +127,13 @@ footer{background:var(--nav);color:#d6d8da;font-size:14px}
 footer .in{max-width:1240px;margin:0 auto;padding:24px max(4vw,16px)}
 footer a{color:#fff}
 @media(prefers-reduced-motion:no-preference){.fade{animation:f .5s ease both}@keyframes f{from{opacity:0}to{opacity:1}}}
+
+/* animation */
+.anim svg{display:block;width:100%;height:auto}
+.anim .cap{font-size:18px;min-height:3.2em;margin:12px 0;max-width:70ch}
+.anim .ctrl{gap:16px}
+.sbtn{font:600 15px var(--sans);padding:8px 14px;border-radius:3px;border:2px solid var(--viz);background:#fff;color:var(--viz);cursor:pointer;min-height:44px}
+.sbtn[aria-pressed=true]{background:var(--viz);color:#fff}
+.scrub{flex:1 1 220px;display:flex;flex-direction:column}
+.anim .sv{overflow-x:auto}
+@media(max-width:700px){.anim svg{min-width:720px}.anim .sv::after{content:"Swipe for at se hele forløbet";display:block;font-size:13px;color:var(--muted)}}
