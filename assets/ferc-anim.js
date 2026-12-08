@@ -22,6 +22,16 @@
       [31, 40, 3, 'Commit. Underviseren vælger, skriver begrundelsen og tager ansvaret. Valget er menneskets, ikke AI\'ens.']
     ];
     const T = 40;
+    const EX = {
+      bnp: { lines: ['Mål: vurdere to', 'forklaringer på BNP', 'Kriterie: begrundet', 'konklusion', 'Ikke: tal udenad'],
+        c1: ['Forslag 1', 'debat mellem forklaringer'], c2: ['Forslag 2', 'detektiver med spor'], cm: ['Kombineret', 'data-spor og konfrontation'],
+        crit: [['Tager stilling', '✓', '–'], ['Bygger på evidens', '–', '✓'], ['AI skriver ikke', '✓', '✓']], nc: '+ rigtige tal fra DST',
+        commit: ['Valgt, fordi den', 'kræver data og', 'stillingtagen.'], what: 'en aktivitet om BNP-faldet i 2020' },
+      mkt: { lines: ['Mål: flere faste', 'kunder til Brewhouse', 'Kriterie: målbar', 'effekt (ROMI)', 'Ikke: kun likes'],
+        c1: ['Fordeling 1', 'sociale medier og influencere'], c2: ['Fordeling 2', 'events og smagsprøver'], cm: ['Fordeling 3', 'events + målrettede annoncer'],
+        crit: [['Rammer målgruppen', '✓', '✓'], ['Målbar ROMI', '✓', '–'], ['Inden for budget', '–', '✓']], nc: '+ CLV, ikke kun salg',
+        commit: ['Valgt, fordi den', 'kan måles og giver', 'loyale kunder.'], what: 'et marketingbudget for Brewhouse' }
+    };
 
     // fasebjælke
     const phases = ['Frame', 'Explore', 'Refine', 'Commit'];
@@ -48,11 +58,12 @@
     el('rect', { x: 30, y: 130, width: 250, height: 300, fill: C.paper, stroke: C.rule }, brief);
     txt('Brief', { x: 50, y: 165, 'font-family': SERIF, 'font-weight': 600, 'font-size': 24, fill: C.ink }, brief);
     const lines = ['Mål: vurdere to', 'forklaringer på BNP', 'Kriterie: begrundet', 'konklusion', 'Ikke: tal udenad'];
+    const lineEls = [];
     const clips = lines.map((s, i) => {
       const id = 'cl' + i;
       const cp = el('clipPath', { id }, defs);
       const r = el('rect', { x: 45, y: 185 + i * 44, width: 0, height: 40 }, cp);
-      txt(s, { x: 50, y: 214 + i * 44, 'font-family': HAND, 'font-size': 28, fill: C.coralInk, 'clip-path': `url(#${id})` }, brief);
+      lineEls.push(txt(s, { x: 50, y: 214 + i * 44, 'font-family': HAND, 'font-size': 28, fill: C.coralInk, 'clip-path': `url(#${id})` }, brief));
       return r;
     });
 
@@ -67,9 +78,9 @@
     // forslagskort
     const card = (label, sub) => {
       const g = el('g', { opacity: 0 });
-      el('rect', { x: 0, y: 0, width: 250, height: 78, rx: 6, fill: C.paper, stroke: C.viz, 'stroke-width': 3 }, g);
-      txt(label, { x: 16, y: 32, 'font-family': SERIF, 'font-weight': 600, 'font-size': 22, fill: C.ink }, g);
-      txt(sub, { x: 16, y: 60, 'font-family': SANS, 'font-size': 18, fill: C.muted }, g);
+      el('rect', { x: 0, y: 0, width: 280, height: 78, rx: 6, fill: C.paper, stroke: C.viz, 'stroke-width': 3 }, g);
+      g.l = txt(label, { x: 16, y: 32, 'font-family': SERIF, 'font-weight': 600, 'font-size': 22, fill: C.ink }, g);
+      g.s = txt(sub, { x: 16, y: 60, 'font-family': SANS, 'font-size': 17, fill: C.muted }, g);
       return g;
     };
     const c1 = card('Forslag 1', 'debat mellem forklaringer');
@@ -78,28 +89,37 @@
 
     // kriterietabel
     const tab = el('g', { opacity: 0 });
-    txt('Kriterier', { x: 610, y: 192, 'font-family': SERIF, 'font-weight': 600, 'font-size': 22, fill: C.ink }, tab);
-    txt('1', { x: 812, y: 192, 'text-anchor': 'middle', 'font-family': SANS, 'font-weight': 600, 'font-size': 20, fill: C.viz }, tab);
-    txt('2', { x: 856, y: 192, 'text-anchor': 'middle', 'font-family': SANS, 'font-weight': 600, 'font-size': 20, fill: C.viz }, tab);
+    txt('Kriterier', { x: 632, y: 192, 'font-family': SERIF, 'font-weight': 600, 'font-size': 22, fill: C.ink }, tab);
+    txt('1', { x: 828, y: 192, 'text-anchor': 'middle', 'font-family': SANS, 'font-weight': 600, 'font-size': 20, fill: C.viz }, tab);
+    txt('2', { x: 868, y: 192, 'text-anchor': 'middle', 'font-family': SANS, 'font-weight': 600, 'font-size': 20, fill: C.viz }, tab);
     const crit = [['Tager stilling', '✓', '–'], ['Bygger på evidens', '–', '✓'], ['AI skriver ikke', '✓', '✓']];
-    const marks = [];
+    const marks = [], critEls = [];
     crit.forEach((r, i) => {
-      txt(r[0], { x: 610, y: 232 + i * 40, 'font-family': SANS, 'font-size': 19, fill: C.ink }, tab);
-      [r[1], r[2]].forEach((v, j) => marks.push(txt(v, { x: 812 + j * 44, y: 232 + i * 40, 'text-anchor': 'middle', 'font-size': 22, 'font-weight': 700, fill: v === '✓' ? C.sage : C.coralInk, opacity: 0 }, tab)));
+      critEls[i] = txt(r[0], { x: 632, y: 232 + i * 40, 'font-family': SANS, 'font-size': 19, fill: C.ink }, tab);
+      [r[1], r[2]].forEach((v, j) => marks.push(txt(v, { x: 828 + j * 40, y: 232 + i * 40, 'text-anchor': 'middle', 'font-size': 22, 'font-weight': 700, fill: v === '✓' ? C.sage : C.coralInk, opacity: 0 }, tab)));
     });
     const newCritClip = el('rect', { x: 600, y: 322, width: 0, height: 44 }, el('clipPath', { id: 'nc' }, defs));
-    const newCrit = txt('+ rigtige tal fra DST', { x: 610, y: 355, 'font-family': HAND, 'font-size': 28, fill: C.coralInk, 'clip-path': 'url(#nc)' });
+    const newCrit = txt('+ rigtige tal fra DST', { x: 632, y: 355, 'font-family': HAND, 'font-size': 28, fill: C.coralInk, 'clip-path': 'url(#nc)' });
 
     // commit
     const commitClip = el('rect', { x: 920, y: 250, width: 0, height: 140 }, el('clipPath', { id: 'cc' }, defs));
     const commitTxt = el('g', { 'clip-path': 'url(#cc)' });
-    ['Valgt, fordi den', 'kræver data og', 'stillingtagen.'].forEach((s2, i) => txt(s2, { x: 930, y: 290 + i * 32, 'font-family': HAND, 'font-size': 28, fill: C.coralInk }, commitTxt));
+    const commitEls = ['Valgt, fordi den', 'kræver data og', 'stillingtagen.'].map((s2, i) => txt(s2, { x: 930, y: 290 + i * 32, 'font-family': HAND, 'font-size': 28, fill: C.coralInk }, commitTxt));
     const stamp = el('g', { opacity: 0 });
     el('rect', { x: -78, y: -26, width: 156, height: 52, rx: 4, fill: 'none', stroke: C.coralInk, 'stroke-width': 3 }, stamp);
     txt('Mit ansvar', { x: 0, y: 9, 'text-anchor': 'middle', 'font-family': SANS, 'font-weight': 700, 'font-size': 22, fill: C.coralInk }, stamp);
     const human = txt('', { x: 150, y: 470, 'text-anchor': 'middle', 'font-family': HAND, 'font-size': 26, fill: C.coralInk });
     const ai = txt('', { x: 600, y: 470, 'text-anchor': 'middle', 'font-family': HAND, 'font-size': 26, fill: C.viz });
 
+    let ex = EX.bnp;
+    const setEx = key => {
+      ex = EX[key];
+      ex.lines.forEach((v, i) => lineEls[i].textContent = v);
+      [[c1, ex.c1], [c2, ex.c2], [cm, ex.cm]].forEach(([g, v]) => { g.l.textContent = v[0]; g.s.textContent = v[1]; });
+      ex.crit.forEach((r, i) => { critEls[i].textContent = r[0]; [r[1], r[2]].forEach((v, j) => { const n = marks[i * 2 + j]; n.textContent = v; n.setAttribute('fill', v === '✓' ? C.sage : C.coralInk); }); });
+      newCrit.textContent = ex.nc;
+      ex.commit.forEach((v, i) => commitEls[i].textContent = v);
+    };
     const place = (g, x, y, o, sc = 1) => { g.setAttribute('transform', `translate(${x} ${y}) scale(${sc})`); g.setAttribute('opacity', o); };
 
     function render(t) {
@@ -142,7 +162,7 @@
       place(c1, lerp(400, 330, a1) - merge * 0, lerp(250, lerp(172, 210, merge), a1), a1 * (1 - merge), lerp(.6, 1, a1));
       place(c2, lerp(500, 330, a1), lerp(300, lerp(290, 250, merge), a1), a1 * (1 - merge), lerp(.6, 1, a1));
       const go = k(t, 31.5, 34);
-      place(cm, lerp(330, 925, go), lerp(230, 160, go), k(t, 27.5, 29.5), 1);
+      place(cm, lerp(330, 905, go), lerp(230, 160, go), k(t, 27.5, 29.5), 1);
 
       // Refine: kriterier
       tab.setAttribute('opacity', k(t, 18, 19.5) * (1 - k(t, 30, 31.5)));
@@ -178,6 +198,13 @@
     prog.max = T; prog.step = .1;
     prog.addEventListener('input', () => { stop(); t = +prog.value; draw(); });
     scBtns.forEach((b, n) => b.addEventListener('click', () => { t = reduce ? SC[n][1] - .01 : SC[n][0]; draw(); if (!reduce) start(); else stop(); }));
+    const exBtns = [...root.querySelectorAll('[data-ex]')];
+    exBtns.forEach(b => b.addEventListener('click', () => {
+      exBtns.forEach(x => x.setAttribute('aria-pressed', x === b)); setEx(b.dataset.ex);
+      root.querySelector('.exwhat').textContent = ex.what; curScene = -1; t = reduce ? T : 0; draw(); if (!reduce) start();
+    }));
+    setEx((exBtns.find(b => b.getAttribute('aria-pressed') === 'true') || { dataset: { ex: 'bnp' } }).dataset.ex);
+    if (root.querySelector('.exwhat')) root.querySelector('.exwhat').textContent = ex.what;
     if (reduce) { t = T; draw(); }
     else {
       draw();
