@@ -22,11 +22,23 @@
       count.textContent = `Slide ${si + 1} af ${slides.length}`;
       location.replace('#' + (si + 1));
       if (notesWin && !notesWin.closed) writeNotes();
+      writeInline();
     };
     const next = () => { const n = steps(slides[si]).length; if (step < n) step++; else if (si < slides.length - 1) { si++; step = 0; } render(); };
     const prev = () => { if (step > 0) step--; else if (si > 0) { si--; step = steps(slides[si]).length; } render(); };
     const go = i => { si = Math.max(0, Math.min(slides.length - 1, i)); step = 0; render(); };
-    const full = () => { if (document.fullscreenElement) document.exitFullscreen(); else deck.requestFullscreen && deck.requestFullscreen(); };
+    const fsEl = () => document.fullscreenElement || document.webkitFullscreenElement;
+    const pres = on => { deck.classList.toggle('pres', on); document.body.classList.toggle('d-lock', on); fit(); };
+    const full = () => {
+      if (fsEl()) { (document.exitFullscreen || document.webkitExitFullscreen).call(document); return; }
+      if (deck.classList.contains('pres')) { pres(false); return; }
+      const req = deck.requestFullscreen || deck.webkitRequestFullscreen;
+      if (req) { const r = req.call(deck); if (r && r.catch) r.catch(() => pres(true)); } else pres(true);
+    };
+    const inl = document.querySelector('.d-inotes'), inlBtn = document.querySelector('[data-d=inline]');
+    const inline = () => { const on = inl.hidden; inl.hidden = !on; inlBtn.setAttribute('aria-pressed', on); writeInline(); };
+    const writeInline = () => { if (!inl || inl.hidden) return; const s = slides[si];
+      inl.innerHTML = `<p class="h">Noter til slide ${si + 1} · trin ${step} af ${steps(s).length}</p>` + s.querySelector('.notes').textContent.split('\n').map(t => `<p>${t.replace(/</g, '&lt;')}</p>`).join(''); };
     const writeNotes = () => {
       const d = notesWin.document, s = slides[si], n = s.querySelector('.notes');
       const nxt = slides[si + 1] ? (slides[si + 1].querySelector('h1,h2') || {}).textContent : 'Sidste slide';
@@ -50,11 +62,22 @@
       else if (k === 'Home') go(0); else if (k === 'End') go(slides.length - 1);
       else if (k === 'f' || k === 'F') full(); else if (k === 'n' || k === 'N') notes();
     };
-    document.addEventListener('keydown', e => { if (document.activeElement === deck || document.fullscreenElement === deck || e.target === document.body) key(e); });
-    deck.addEventListener('click', e => { if (!e.target.closest('a')) { deck.focus(); next(); } });
-    document.querySelectorAll('[data-d]').forEach(b => b.addEventListener('click', () => ({ next, prev, full, notes })[b.dataset.d]()));
+    document.addEventListener('keydown', e => { if (document.activeElement === deck || fsEl() === deck || deck.classList.contains('pres') || e.target === document.body) key(e); });
+    let tx = null, ty = 0, swiped = false;
+    deck.addEventListener('touchstart', e => { const t = e.touches[0]; tx = t.clientX; ty = t.clientY; swiped = false; }, { passive: true });
+    deck.addEventListener('touchend', e => { if (tx === null) return; const t = e.changedTouches[0], dx = t.clientX - tx, dy = t.clientY - ty; tx = null;
+      if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) { swiped = true; dx < 0 ? next() : prev(); } });
+    deck.addEventListener('click', e => {
+      if (e.target.closest('a,.d-fsbar')) return;
+      if (swiped) { swiped = false; return; }
+      deck.focus({ preventScroll: true });
+      const r = deck.getBoundingClientRect();
+      (e.clientX - r.left < r.width * 0.2) ? prev() : next();
+    });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && deck.classList.contains('pres')) pres(false); });
+    document.querySelectorAll('[data-d]').forEach(b => b.addEventListener('click', () => ({ next, prev, full, notes, inline })[b.dataset.d]()));
     new ResizeObserver(fit).observe(deck);
-    document.addEventListener('fullscreenchange', fit);
+    document.addEventListener('fullscreenchange', fit); document.addEventListener('webkitfullscreenchange', fit);
     const h = parseInt(location.hash.slice(1)); if (h) si = Math.min(slides.length, h) - 1;
     fit(); render();
   }

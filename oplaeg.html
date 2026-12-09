@@ -9,7 +9,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Hanken+Grotesk:wght@400;600&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="assets/favicon-180.png">
+<link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/favicon-180.png">
+<meta name="apple-mobile-web-app-title" content="FERC">
 <link rel="stylesheet" href="assets/style.css">
 <link rel="stylesheet" href="assets/deck.css">
 </head>
@@ -21,8 +23,9 @@
 </div></header>
 <main>
 <h1>Oplæg: FERC, plads til mennesket</h1>
-<p class="lead">Oplægget om FERC som slides. Du kan præsentere direkte herfra i fuld skærm. Klik eller tryk på højre pil for næste trin, venstre pil for at gå tilbage, F for fuld skærm og N for talernoterne i et separat vindue.</p>
+<p class="lead">Oplægget om FERC som slides. Du kan præsentere direkte herfra i fuld skærm. Klik, tryk eller brug højre pil for næste trin og venstre pil for at gå tilbage. F giver fuld skærm, og N åbner talernoterne i et separat vindue.</p>
 <div class="deck" id="deck" tabindex="0" aria-label="Oplæg, 14 slides">
+<div class="d-fsbar" aria-label="Styring i fuld skærm"><button data-d="prev" aria-label="Forrige trin">‹</button><button data-d="next" aria-label="Næste trin">›</button><button data-d="full" aria-label="Luk fuld skærm">✕</button></div>
 <div class="stage">
 <section class="sl title" aria-roledescription="slide" aria-label="Slide 1 af 14"><h1 class="d-h1">FERC: plads til mennesket i arbejdet med AI</h1>
 <p class="d-sub st">Frame – Explore – Refine – Commit<br>Oplæg og instruktion til undervisere og studerende</p><aside class="notes" hidden>Velkommen. Oplægget har to dele.
@@ -108,8 +111,11 @@ Næste skridt: Vælg én opgave i dette semester, hvor I prøver en fuld FERC-cy
 <button class="btn" data-d="next" aria-label="Næste trin">Næste</button>
 <span class="d-count" aria-live="polite"></span>
 <button class="btn ghost" data-d="full">Fuld skærm (F)</button>
-<button class="btn ghost" data-d="notes">Talernoter (N)</button>
+<button class="btn ghost" data-d="notes">Talernoter i vindue (N)</button>
+<button class="btn ghost" data-d="inline" aria-pressed="false">Noter under slide</button>
 </div>
+<div class="d-inotes" hidden></div>
+<p class="note-small">På iPad: tryk eller swipe mod venstre for næste trin, swipe mod højre eller tryk i venstre kant for at gå tilbage. Brug "Noter under slide", når du præsenterer fra iPad.</p>
 <p class="note-small">Oplægget findes også som PowerPoint med de samme slides og noter. Kilderne står på sidste slide.</p>
 <nav class="next" aria-label="Sidenavigation"><a href="eksempel.html">Forrige: Eksempel</a><a href="vaerktoejer.html">Næste: Værktøjer</a></nav>
 </main>

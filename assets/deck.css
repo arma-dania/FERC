@@ -91,3 +91,14 @@
 .d-refs{font-size:17px}
 .d-row{padding:13px 26px}
 .d-hrh .bigdoc{height:320px}.d-hrh .bids{gap:8px}.d-hrh .bids div{height:74px}.d-hrh .bigdoc .in,.d-hrh .lens{height:74px}.d-hrh .bigdoc .out{inset:74px 0 0 0}.d-hrh .hres{margin-top:8px;font-size:27px}
+/* fuld skærm: webkit og reserve-tilstand (iPad) */
+.deck:-webkit-full-screen{background:#111;aspect-ratio:auto;width:100vw;height:100vh;box-shadow:none}
+.deck.pres{position:fixed;inset:0;z-index:100;width:100vw;height:100vh;height:100dvh;aspect-ratio:auto;background:#111;box-shadow:none}
+body.d-lock{overflow:hidden}
+.deck{touch-action:pan-y;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+.d-fsbar{display:none;position:absolute;right:12px;bottom:12px;z-index:5;gap:8px}
+.deck:fullscreen .d-fsbar,.deck:-webkit-full-screen .d-fsbar,.deck.pres .d-fsbar{display:flex}
+.d-fsbar button{width:48px;height:48px;border-radius:50%;border:0;background:rgba(31,35,37,.55);color:#fff;font:600 24px var(--sans);cursor:pointer;opacity:.5}
+.d-fsbar button:hover,.d-fsbar button:focus-visible{opacity:1}
+.d-inotes{margin-top:14px;background:#fff;padding:18px 22px;border-left:4px solid var(--sage);font-size:17px;line-height:1.55;max-height:40vh;overflow:auto}
+.d-inotes p{margin:0 0 10px}.d-inotes .h{font:600 14px var(--sans);color:#5a5e61}
