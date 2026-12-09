@@ -118,3 +118,17 @@ body.d-lock{overflow:hidden}
 .d-inotes{margin-top:14px;background:#fff;padding:18px 22px;border-left:4px solid var(--sage);font-size:17px;line-height:1.55;max-height:40vh;overflow:auto}
 .d-inotes p{margin:0 0 10px}.d-inotes .h{font:600 14px var(--sans);color:#5a5e61}
 .d-pr .d-quote{grid-column:1/-1}
+
+/* hop mellem slides */
+.d-jump{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:8px}
+.d-jump button{display:flex;gap:10px;align-items:baseline;width:100%;text-align:left;background:#fff;border:1px solid var(--rule);border-radius:6px;padding:8px 12px;font:15px/1.3 var(--sans);color:var(--ink);cursor:pointer;min-height:44px}
+.d-jump button b{font-family:var(--serif);color:var(--coral-ink);min-width:1.4em}
+.d-jump button span{overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.d-jump button:hover{border-color:var(--coral)}
+.d-jump button:focus-visible{outline:3px solid var(--viz);outline-offset:2px}
+.d-jump button[aria-current]{background:var(--coral);border-color:var(--coral)}.d-jump button[aria-current] b{color:var(--ink)}
+.d-ov{position:absolute;inset:0;z-index:6;background:var(--ink);padding:4% 5%;overflow:auto;cursor:default}
+.d-ov[hidden]{display:none}
+.d-ov p{color:#fff;font:600 22px var(--serif);margin:0}
+.d-ov .d-jump{grid-template-columns:repeat(3,1fr);gap:12px}
+.d-ov .d-jump button{font-size:18px;padding:14px 16px}
