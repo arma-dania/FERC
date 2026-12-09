@@ -40,10 +40,20 @@
     const writeInline = () => { if (!inl || inl.hidden) return; const s = slides[si];
       inl.innerHTML = `<p class="h">Noter til slide ${si + 1} · trin ${step} af ${steps(s).length}</p>` + s.querySelector('.notes').textContent.split('\n').map(t => `<p>${t.replace(/</g, '&lt;')}</p>`).join(''); };
     const ov = deck.querySelector('.d-ov');
-    const ovShow = on => { ov.hidden = !on; };
+    const ovShow = on => { ov.hidden = !on; if (on) requestAnimationFrame(() => fitMini()); };
     const ovToggle = () => ovShow(ov.hidden);
     const jumps = [...document.querySelectorAll('.d-jump')];
-    jumps.forEach(l => { l.innerHTML = slides.map((s, i) => `<li><button type="button" data-go="${i}"><b>${i + 1}</b><span>${((s.querySelector('h1,h2') || {}).textContent || '').replace(/</g, '&lt;')}</span></button></li>`).join(''); });
+    const ttl = s => ((s.querySelector('h1,h2') || {}).textContent || '').replace(/"/g, '&quot;');
+    jumps.forEach(l => {
+      l.innerHTML = slides.map((s, i) => `<li><button type="button" data-go="${i}" title="${i + 1}. ${ttl(s)}" aria-label="Slide ${i + 1}: ${ttl(s)}"><span class="mini"><span class="mst"></span></span><b>${i + 1}</b></button></li>`).join('');
+      l.querySelectorAll('.mst').forEach((m, i) => {
+        const c = slides[i].cloneNode(true); c.classList.add('on'); c.removeAttribute('aria-label'); c.setAttribute('aria-hidden', 'true');
+        c.querySelectorAll('.st,.d-src').forEach(e => e.classList.add('in')); c.querySelectorAll('.notes,[id]').forEach(e => e.matches('.notes') ? e.remove() : e.removeAttribute('id'));
+        m.appendChild(c);
+      });
+    });
+    const fitMini = () => jumps.forEach(l => l.querySelectorAll('.mini').forEach(m => { const k = m.clientWidth / 1280; m.firstChild.style.transform = `scale(${k})`; }));
+    new ResizeObserver(fitMini).observe(document.body); document.addEventListener('fullscreenchange', fitMini);
     document.addEventListener('click', e => { const b = e.target.closest('[data-go]'); if (!b) return; e.stopPropagation(); ovShow(false); go(+b.dataset.go); if (!deck.classList.contains('pres') && !fsEl()) deck.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); }, true);
     const markJump = () => jumps.forEach(l => l.querySelectorAll('button').forEach((b, i) => b.toggleAttribute('aria-current', i === si)));
     let num = '';
