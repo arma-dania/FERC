@@ -5,7 +5,7 @@
     const slides = [...deck.querySelectorAll('.sl')];
     const count = document.querySelector('.d-count');
     let si = 0, step = 0, notesWin = null, timer = null;
-    const steps = s => [...s.querySelectorAll('.st')];
+    const steps = s => [...s.querySelectorAll('.st')].map((e, i) => [e, e.dataset.o != null ? +e.dataset.o : i]).sort((a, b) => a[1] - b[1]).map(x => x[0]);
     const fit = () => {
       const W = deck.clientWidth, H = deck.clientHeight;
       const k = Math.min(W / 1280, H / 720);
