@@ -39,6 +39,11 @@
         crit: [['Følger alle faser', '✓', '–'], ['Bruger rigtige data', '–', '✓'], ['Finder smertepunkt', '–', '✓']], nc: 'Konkret forslag', ncWhy: 'kortet skal føre til en forbedring',
         commit: ['Valgt, fordi den', 'bygger på gæster', 'og ender i handling.'], what: 'et forløb om kunderejsen på serviceøkonom' }
     };
+    EX.gen = { lines: ['Mål: hvad skal', 'opgaven opnå?', 'Kriterier: hvad', 'er godt nok?', 'Ikke: hvad udelades?'],
+      c1: ['Forslag A', 'én mulig vej'], c2: ['Forslag B', 'en reelt anden vej'], cm: ['Forslag C', 'ny version i skærpet ramme'],
+      crit: [['Kriterium 1', '✓', '–'], ['Kriterium 2', '–', '✓'], ['Kriterium 3', '✓', '✓']], nc: 'Skærpet kriterium', ncWhy: 'sammenligningen viste, hvad der manglede',
+      ncStep: 'skærper et kriterium, fordi sammenligningen viste, hvad der manglede.',
+      commit: ['Valgt, fordi …', 'begrundelsen', 'skriver jeg selv.'], what: '' };
     let ex = EX.mkt;
 
     const defs = el('defs', {});
@@ -120,7 +125,7 @@
       [9.5, 'ai', () => 'fylder rammen med mulige forslag.'],
       [13, 'hu', () => 'beder om mindst to reelt forskellige forslag.'],
       [18.5, 'hu', () => 'sammenligner forslagene mod kriterierne: hvad mangler i hvert?'],
-      [23, 'hu', () => `skærper et kriterium: »${ex.nc}«, fordi ${ex.ncWhy}.`],
+      [23, 'hu', () => ex.ncStep || `skærper et kriterium: »${ex.nc}«, fordi ${ex.ncWhy}.`],
       [25.5, 'hu', () => 'strammer dermed rammen: forslag uden for den falder væk.'],
       [28.5, 'ai', () => 'laver en ny version inden for den skærpede ramme.'],
       [34.5, 'hu', () => 'vurderer den nye version mod alle kriterier, også det nye.'],
@@ -268,7 +273,7 @@
       if (what) what.textContent = ex.what; curScene = -1; t = reduce ? T : 0; draw(); if (!reduce) start();
     }));
     const init = exBtns.find(b => b.getAttribute('aria-pressed') === 'true');
-    setEx(init ? init.dataset.ex : 'mkt');
+    setEx(root.dataset.mode === 'general' ? 'gen' : init ? init.dataset.ex : 'mkt');
     if (what) what.textContent = ex.what;
     if (reduce) { t = T; draw(); }
     else {
