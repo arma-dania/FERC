@@ -101,3 +101,4 @@ body.d-lock{overflow:hidden}
 .d-fsbar button:hover,.d-fsbar button:focus-visible{opacity:1}
 .d-inotes{margin-top:14px;background:#fff;padding:18px 22px;border-left:4px solid var(--sage);font-size:17px;line-height:1.55;max-height:40vh;overflow:auto}
 .d-inotes p{margin:0 0 10px}.d-inotes .h{font:600 14px var(--sans);color:#5a5e61}
+.d-pr .d-quote{grid-column:1/-1}
