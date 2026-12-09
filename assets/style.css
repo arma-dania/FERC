@@ -138,3 +138,28 @@ footer a{color:#fff}
 .anim .sv{overflow-x:auto}
 @media(max-width:700px){.anim svg{min-width:720px}.anim .sv::after{content:"Swipe for at se hele forløbet";display:block;font-size:13px;color:var(--muted)}}
 .anim .exsel{gap:10px;margin-bottom:12px}
+/* definition */
+.defin{margin:8px 0 28px}.defq{font-family:var(--serif);font-weight:600;font-size:clamp(22px,2.6vw,30px);line-height:1.25;margin:6px 0 10px;max-width:34ch}
+/* AU-spørgsmål pr. fase */
+.ausp{display:flex;flex-direction:column;gap:2px;margin:-4px 0 14px}.ausp .hand{font-size:28px}
+/* fem principper */
+.princ{list-style:none;padding:0;margin:0 0 8px;display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px}
+.princ li{flex-direction:row;gap:14px;align-items:flex-start}.princ p{margin:0}
+.pn{font-family:var(--hand);font-weight:600;font-size:40px;line-height:.9;color:var(--sage);min-width:22px}
+/* Human Review Horizon */
+.hrh .hz{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:18px;font-size:15px}
+.zh{display:flex;flex-direction:column;padding:12px 12px 14px;gap:2px}.zh b{font-family:var(--serif);font-size:17px;margin-bottom:4px}
+.z1{background:color-mix(in srgb,var(--viz) 7%,#fff)}.z2{background:color-mix(in srgb,var(--viz) 16%,#fff)}.z3{background:color-mix(in srgb,var(--viz) 30%,#fff)}
+.track{grid-column:1/-1;position:relative;display:flex;flex-direction:column;gap:8px;padding:16px 0 16px;background:linear-gradient(90deg,color-mix(in srgb,var(--viz) 7%,#fff) 0 33.33%,color-mix(in srgb,var(--viz) 16%,#fff) 33.33% 66.66%,color-mix(in srgb,var(--viz) 30%,#fff) 66.66%)}
+.hline{position:absolute;left:50%;top:0;bottom:0;border-left:3px dashed var(--viz)}
+.hline span{position:absolute;top:-2px;left:8px;font-family:var(--hand);font-weight:600;font-size:22px;color:var(--viz);white-space:nowrap}
+.blk{background:#fff;border:3px solid var(--viz);border-radius:6px;padding:8px 12px;margin-left:10px;display:flex;flex-direction:column;transition:width .5s ease,opacity .3s}
+.blk b{font-family:var(--serif)}.blk i{font-style:normal;font-size:13px;color:var(--viz);font-weight:600}
+.blk.b0{font-family:var(--serif);font-weight:600;padding:22px 14px;margin-top:22px}
+.hrh[data-mode="1"] .blk[data-m="4"],.hrh[data-mode="4"] .blk[data-m="1"]{display:none}
+.hrh[data-mode="1"] .b0{width:calc(94% - 10px)}
+.hrh[data-mode="4"] .blk[data-m="4"]{width:calc(44% - 10px)}
+.hrh[data-mode="4"] .blk[data-m="4"]:first-of-type{margin-top:22px}
+.hzv{font-family:var(--hand);font-weight:600;font-size:25px;line-height:1.15;color:var(--coral-ink);margin:14px 0 0}
+@media(max-width:700px){.hrh .hz{font-size:13px}.zh{padding:8px}.zh b{font-size:14px}.hrh[data-mode="4"] .blk[data-m="4"]{width:calc(48% - 10px)}.blk{font-size:13px}}
+@media(prefers-reduced-motion:reduce){.blk{transition:none}}

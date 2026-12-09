@@ -41,11 +41,13 @@
 <button role="tab" data-t="r"><b>Refine</b>Forfin</button><span class="c" aria-hidden="true">→</span>
 <button class="h" role="tab" data-t="c"><b>Commit</b>Beslut</button>
 </div>
-<div class="paper panel" data-p="f"><div class="draftgrid"><div><h3>Frame</h3><p>Du formulerer din intention, før AI genererer noget: mål, målgruppe, rammer, værdier, succeskriterier og hvad opgaven ikke handler om.</p><div class="who">Eksempel på prompt</div><p class="prompt">Jeg vil designe en aktivitet på 90 minutter. Læringsmål: … Rammer: … Succeskriterium: … Den handler ikke om at lære tal udenad.</p></div><div class="margin">Fælden: at springe Frame over og lade AI'en gætte, hvad du vil.</div></div></div>
-<div class="paper panel" data-p="e" hidden><div class="draftgrid"><div><h3>Explore</h3><p>Du beder om flere reelt forskellige alternativer inden for rammen. Mindst to, så du kan sammenligne.</p><div class="who">Eksempel på prompt</div><p class="prompt">Giv mig to reelt forskellige forslag. Beskriv for hvert: forløbet, hvad de studerende gør, og hvor AI indgår.</p></div><div class="margin sage">Fælden: at bede om én løsning og så rette i den.</div></div></div>
-<div class="paper panel" data-p="r" hidden><div class="draftgrid"><div><h3>Refine</h3><p>Du vurderer alternativerne mod hinanden: styrker, svagheder, afvejninger og mangler. Derefter justerer du kriterierne til næste runde, så vurderingen ændrer søgefeltet og ikke blot pudser ét produkt.</p><p>Derfra går det tilbage til Explore: AI laver en ny runde inden for den skærpede ramme, og du vurderer igen. Løkken mellem Explore og Refine kører, til du vurderer, at et forslag holder. Det er dig, der stopper den.</p><div class="who">Eksempel på prompt</div><p class="prompt">Sammenlign forslagene mod læringsmålet. Jeg skærper et kriterium: … Lav en ny version, der kombinerer …</p></div><div class="margin sage">Fælden: at bede AI'en om at "gøre den bedre" uden at sige, hvad bedre betyder.</div></div></div>
-<div class="paper panel" data-p="c" hidden><div class="draftgrid"><div><h3>Commit</h3><p>Du vælger, skriver din begrundelse ned og påtager dig ansvaret. Commit skrives af dig, ikke af AI'en.</p><div class="who">Eksempel</div><p class="prompt">Jeg vælger den kombinerede version, fordi … Jeg ændrer selv … Jeg står inde for …</p></div><div class="margin">Fælden: at lade AI'ens anbefaling blive beslutningen.</div></div></div>
+<div class="paper panel" data-p="f"><div class="draftgrid"><div><h3>Frame</h3><div class="ausp"><span class="who">AU: Definér problemet og kriterierne</span><span class="hand">»Forklar, hvad du ved«</span></div><p>Du formulerer din intention, før AI genererer noget: mål, målgruppe, rammer, værdier, succeskriterier og hvad opgaven ikke handler om.</p><div class="who">Eksempel på prompt</div><p class="prompt">Jeg vil designe en aktivitet på 90 minutter. Læringsmål: … Rammer: … Succeskriterium: … Den handler ikke om at lære tal udenad.</p></div><div class="margin">Fælden: at springe Frame over og lade AI'en gætte, hvad du vil.</div></div></div>
+<div class="paper panel" data-p="e" hidden><div class="draftgrid"><div><h3>Explore</h3><div class="ausp"><span class="who">AU: Udvid alternativer og perspektiver</span><span class="hand sage">»Hvilke muligheder mangler vi?«</span></div><p>Du beder om flere reelt forskellige alternativer inden for rammen. Mindst to, så du kan sammenligne.</p><div class="who">Eksempel på prompt</div><p class="prompt">Giv mig to reelt forskellige forslag. Beskriv for hvert: forløbet, hvad de studerende gør, og hvor AI indgår.</p></div><div class="margin sage">Fælden: at bede om én løsning og så rette i den.</div></div></div>
+<div class="paper panel" data-p="r" hidden><div class="draftgrid"><div><h3>Refine</h3><div class="ausp"><span class="who">AU: Vurdér usikkerhed og afvejninger</span><span class="hand sage">»Hvad kan jeg lide, og hvad kan jeg ikke lide?«</span></div><p>Du vurderer alternativerne mod hinanden: styrker, svagheder, afvejninger og mangler. Derefter justerer du kriterierne til næste runde, så vurderingen ændrer søgefeltet og ikke blot pudser ét produkt.</p><p>Derfra går det tilbage til Explore: AI laver en ny runde inden for den skærpede ramme, og du vurderer igen. Løkken mellem Explore og Refine kører, til du vurderer, at et forslag holder. Det er dig, der stopper den.</p><div class="who">Eksempel på prompt</div><p class="prompt">Sammenlign forslagene mod læringsmålet. Jeg skærper et kriterium: … Lav en ny version, der kombinerer …</p></div><div class="margin sage">Fælden: at bede AI'en om at "gøre den bedre" uden at sige, hvad bedre betyder.</div></div></div>
+<div class="paper panel" data-p="c" hidden><div class="draftgrid"><div><h3>Commit</h3><div class="ausp"><span class="who">AU: Ej den endelige beslutning</span><span class="hand">»Produktet er nu mit«</span></div><p>Du vælger, skriver din begrundelse ned og påtager dig ansvaret. Commit skrives af dig, ikke af AI'en.</p><div class="who">Eksempel</div><p class="prompt">Jeg vælger den kombinerede version, fordi … Jeg ændrer selv … Jeg står inde for …</p></div><div class="margin">Fælden: at lade AI'ens anbefaling blive beslutningen.</div></div></div>
 </div>
+
+<p class="note-small">Opgaven og spørgsmålet ved hver fase er fra AU's FERC-figur, oversat af os. Kilde: Sherson m.fl. (2026), oplæg ved HI Education Kick-off, Center for Hybrid Intelligence, 25. november 2026.</p>
 
 <h2>To-alternativ-reglen</h2>
 <div class="draftgrid" style="grid-template-columns:minmax(0,1fr) minmax(0,1fr)">
@@ -63,15 +65,43 @@
 <p class="hand" id="gv" aria-live="polite" style="margin-top:16px"></p>
 <p class="note-small">Konstrueret eksempel. Forskerne bag FERC-Bot så netop, at prompts uden reelt indhold, der blot efterlignede fasernes sprog, fik høje scorer.</p>
 
-<h2>Hvornår passer FERC ikke?</h2>
-<p class="prose">FERC er til opgaver, der ender i en beslutning, et produkt eller en handling: idéer, udkast, design. Til rene faktaopslag og videnstilegnelse har du brug for kildekritik, ikke hele cyklussen.</p>
+<h2>Fem principper for FERC</h2>
+<ol class="princ"><li class="card"><span class="pn">1</span><p>Brug FERC til tekstprodukter som idéer og udkast. Informationssøgning fungerer anderledes: til rene faktaopslag har du brug for kildekritik, ikke hele cyklussen.</p></li><li class="card"><span class="pn">2</span><p>FERC er en standardprocedure, der hæver bundniveauet. Det er ikke en religion, der skal følges slavisk.</p></li><li class="card"><span class="pn">3</span><p>Brug aldrig AI som ekspert ud over din egen eller din organisations ekspertise. Du skal kunne se, om svaret er forkert.</p></li><li class="card"><span class="pn">4</span><p>Del samarbejdet op i trin, der er små nok til, at du kan bede om muligheder og vurdere dem. Se Human Review Horizon nedenfor.</p></li><li class="card"><span class="pn">5</span><p>Små trin betyder lavere energiforbrug og pris og mindre afhængighed af Silicon Valley-modeller.</p></li></ol>
+<p class="note-small">Kilde: Sherson m.fl. (2026), oplæg ved HI Education Kick-off, Center for Hybrid Intelligence, 25. november 2026.</p>
+
+<h2>Human Review Horizon</h2>
+<p class="prose">Du kan kun vurdere det, du kan forstå. Din review-horisont er den største mængde, du meningsfuldt kan vurdere i ét FERC-forløb. Overstiger det forventede output din horisont, så bryd opgaven ned først. AU bruger et argumenterende essay som eksempel. Skift mellem de to måder at bede om det på.</p>
+<div class="paper hrh" data-hrh>
+<div class="row exsel" role="group" aria-label="Vælg arbejdsmåde"><button class="sbtn" data-h="1" aria-pressed="true">Hele essayet på én gang</button><button class="sbtn" data-h="4" aria-pressed="false">Brudt ned i fire niveauer</button></div>
+<div class="hz">
+<div class="zh z1"><b>Inden for horisonten</b><span>Dyb forståelse</span><span>Kvalificeret vurdering</span><span>Effektiv forfining</span></div>
+<div class="zh z2"><b>Ved grænsen</b><span>Sværere at forstå</span><span>Flere stikprøver</span><span>Højere risiko</span></div>
+<div class="zh z3"><b>Uden for horisonten</b><span>Overfladisk skimming</span><span>Automationsbias</span><span>Ejerskabet glider</span></div>
+<div class="track"><div class="hline"><span>din horisont</span></div>
+<div class="blk b0" data-m="1">Hele essayet, 500 ord, i ét svar</div>
+<div class="blk" data-m="4"><b>1 Kernebudskab</b>Hvad er vigtigst for læseren?<i>F → E⇄R → C</i></div>
+<div class="blk" data-m="4"><b>2 Narrativ bue</b>Rejsen fra indledning til konklusion<i>F → E⇄R → C</i></div>
+<div class="blk" data-m="4"><b>3 Disposition</b>Hvilke afsnit leverer hver del?<i>F → E⇄R → C</i></div>
+<div class="blk" data-m="4"><b>4 Teksten</b>Afsnit for afsnit, med din egen stemme<i>F → E⇄R → C</i></div>
+</div></div>
+<p class="hzv" aria-live="polite"></p>
+</div>
+<p class="note-small">Kilde: Sherson m.fl. (2026), oplæg ved HI Education Kick-off, Center for Hybrid Intelligence, 25. november 2026. Illustration af begrebet, ikke målte data.</p>
 
 <h2>Udvidelser fra Aarhus Universitet</h2>
-<div class="grid3">
+<div class="grid2">
 <div class="card"><h3>Double FERC</h3><p>To cyklusser efter hinanden: én til at definere problemet, én til at finde løsningen.</p></div>
-<div class="card"><h3>Human Review Horizon</h3><p>Del store opgaver op i bidder, der er små nok til, at du reelt kan gennemgå dem.</p></div>
 <div class="card"><h3>Fake FERC</h3><p>At gå gennem faserne uden reel vurdering. Det er værre end at springe metoden over, fordi resultatet ser professionelt ud.</p></div>
 </div>
+<script>
+{
+const h=document.querySelector('[data-hrh]');
+if(h){const bs=h.querySelectorAll('[data-h]'),v=h.querySelector('.hzv');
+const T={1:'Hele essayet ligger uden for horisonten. Du kan kun skimme det, og AI\'ens valg glider ind som dine.',4:'Hvert niveau ligger inden for horisonten. Hvert niveau går gennem FERC-løkken, før du går videre til det næste.'};
+const set=m=>{bs.forEach(b=>b.setAttribute('aria-pressed',b.dataset.h===m));h.dataset.mode=m;v.textContent=T[m]};
+bs.forEach(b=>b.addEventListener('click',()=>set(b.dataset.h)));set('1');}
+}
+</script>
 <script>
 {
 const t={a:"Nej. Log A har FERC-ordene, men ingen reelle kriterier, ingen sammenligning og ingen begrundelse. Det er fake FERC.",b:"Ja. Log B har konkrete rammer, en sammenligning, et nyt kriterium og en begrundelse, du selv har skrevet."};
