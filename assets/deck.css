@@ -86,7 +86,6 @@
 .d-alt .d-card{font-size:24px;padding:28px 32px}.d-one{height:170px}.d-five{width:100px;height:160px}.d-five b{font-size:40px}.d-five span{font-size:16px}
 .d-ex{gap:18px}.d-exr{grid-template-columns:200px 1fr}.d-exr b{font-size:28px}.d-exr p{font-size:22px;padding:16px 22px;min-height:96px;box-sizing:border-box;display:flex;align-items:center}
 .d-pr{gap:38px 48px}.d-pr p{font-size:22px}.d-pr b{font-size:28px;margin-bottom:4px}.pn{font-size:62px}.d-quote{font-size:38px;padding:28px 32px}
-.sl:nth-child(12) .d-card{min-height:340px;font-size:23px}.sl:nth-child(12) .d-card h3{font-size:29px}
 .d-hrh .bigdoc{height:380px}.d-hrh .bids{gap:10px}.d-hrh .bids div{height:86px}.d-hrh .bigdoc .in,.d-hrh .lens{height:86px}.d-hrh .bigdoc .out{inset:86px 0 0 0;font-size:28px}.d-hrh .bids b{font-size:22px}.d-hrh h3{font-size:26px}.d-hrh .hres{font-size:30px}
 .d-refs{font-size:17px}
 .d-row{padding:13px 26px}
