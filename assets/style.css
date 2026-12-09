@@ -143,7 +143,7 @@ footer a{color:#fff}
 /* AU-spørgsmål pr. fase */
 .ausp{display:flex;flex-direction:column;gap:2px;margin:-4px 0 14px}.ausp .hand{font-size:28px}
 /* fem principper */
-.princ{list-style:none;padding:0;margin:0 0 8px;display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px}
+.princ{list-style:none;padding:0;margin:0 0 8px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:16px}
 .princ li{flex-direction:row;gap:14px;align-items:flex-start}.princ p{margin:0}
 .pn{font-family:var(--hand);font-weight:600;font-size:40px;line-height:.9;color:var(--sage);min-width:22px}
 /* Human Review Horizon */
