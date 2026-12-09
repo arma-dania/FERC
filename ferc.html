@@ -70,21 +70,16 @@
 <p class="note-small">Kilde: Sherson m.fl. (2026), oplæg ved HI Education Kick-off, Center for Hybrid Intelligence, 25. november 2026.</p>
 
 <h2>Human Review Horizon</h2>
-<p class="prose">Du kan kun vurdere det, du kan forstå. Din review-horisont er den største mængde, du meningsfuldt kan vurdere i ét FERC-forløb. Overstiger det forventede output din horisont, så bryd opgaven ned først. AU bruger et argumenterende essay som eksempel. Skift mellem de to måder at bede om det på.</p>
-<div class="paper hrh" data-hrh>
-<div class="row exsel" role="group" aria-label="Vælg arbejdsmåde"><button class="sbtn" data-h="1" aria-pressed="true">Hele essayet på én gang</button><button class="sbtn" data-h="4" aria-pressed="false">Brudt ned i fire niveauer</button></div>
-<div class="hz">
-<div class="zh z1"><b>Inden for horisonten</b><span>Dyb forståelse</span><span>Kvalificeret vurdering</span><span>Effektiv forfining</span></div>
-<div class="zh z2"><b>Ved grænsen</b><span>Sværere at forstå</span><span>Flere stikprøver</span><span>Højere risiko</span></div>
-<div class="zh z3"><b>Uden for horisonten</b><span>Overfladisk skimming</span><span>Automationsbias</span><span>Ejerskabet glider</span></div>
-<div class="track"><div class="hline"><span>din horisont</span></div>
-<div class="blk b0" data-m="1">Hele essayet, 500 ord, i ét svar</div>
-<div class="blk" data-m="4"><b>1 Kernebudskab</b>Hvad er vigtigst for læseren?<i>F → E⇄R → C</i></div>
-<div class="blk" data-m="4"><b>2 Narrativ bue</b>Rejsen fra indledning til konklusion<i>F → E⇄R → C</i></div>
-<div class="blk" data-m="4"><b>3 Disposition</b>Hvilke afsnit leverer hver del?<i>F → E⇄R → C</i></div>
-<div class="blk" data-m="4"><b>4 Teksten</b>Afsnit for afsnit, med din egen stemme<i>F → E⇄R → C</i></div>
-</div></div>
-<p class="hzv" aria-live="polite"></p>
+<p class="prose">Du kan kun vurdere det, du kan forstå. Din review-horisont er den største mængde, du meningsfuldt kan vurdere i ét FERC-forløb. Overstiger det forventede output din horisont, så bryd opgaven ned først. AU bruger et argumenterende essay som eksempel. Den blå boks er det, du kan vurdere grundigt, og den er lige stor i begge kolonner.</p>
+<div class="hrh2">
+<div class="paper"><h3>Hele essayet på én gang</h3><p class="note-small">Du beder AI om 500 ord i ét svar.</p>
+<div class="hst"><div class="lens">Det, du kan vurdere grundigt</div>
+<div class="bigdoc"><div class="in"></div><div class="out">Resten skimmer du. Her glider AI'ens valg ind som dine.</div></div></div>
+<p class="hres" style="color:var(--coral-ink)">Vurderet grundigt: ca. en fjerdedel</p><div class="hbar"><i style="width:23%"></i></div></div>
+<div class="paper"><h3>Brudt ned i fire bidder</h3><p class="note-small">Én bid ad gangen, hver gennem FERC.</p>
+<div class="hst"><div class="lens">Det, du kan vurdere grundigt</div>
+<div class="bids"><div><b>1 Kernebudskab</b><span>✓</span></div><div><b>2 Narrativ bue</b><span>✓</span></div><div><b>3 Disposition</b><span>✓</span></div><div><b>4 Teksten</b><span>✓</span></div></div></div>
+<p class="hres" style="color:var(--sage)">Vurderet grundigt: det hele</p><div class="hbar"><i style="width:100%"></i></div></div>
 </div>
 <p class="note-small">Kilde: Sherson m.fl. (2026), oplæg ved HI Education Kick-off, Center for Hybrid Intelligence, 25. november 2026. Illustration af begrebet, ikke målte data.</p>
 
@@ -93,15 +88,6 @@
 <div class="card"><h3>Double FERC</h3><p>To cyklusser efter hinanden: én til at definere problemet, én til at finde løsningen.</p></div>
 <div class="card"><h3>Fake FERC</h3><p>At gå gennem faserne uden reel vurdering. Det er værre end at springe metoden over, fordi resultatet ser professionelt ud.</p></div>
 </div>
-<script>
-{
-const h=document.querySelector('[data-hrh]');
-if(h){const bs=h.querySelectorAll('[data-h]'),v=h.querySelector('.hzv');
-const T={1:'Hele essayet ligger uden for horisonten. Du kan kun skimme det, og AI\'ens valg glider ind som dine.',4:'Hvert niveau ligger inden for horisonten. Hvert niveau går gennem FERC-løkken, før du går videre til det næste.'};
-const set=m=>{bs.forEach(b=>b.setAttribute('aria-pressed',b.dataset.h===m));h.dataset.mode=m;v.textContent=T[m]};
-bs.forEach(b=>b.addEventListener('click',()=>set(b.dataset.h)));set('1');}
-}
-</script>
 <script>
 {
 const t={a:"Nej. Log A har FERC-ordene, men ingen reelle kriterier, ingen sammenligning og ingen begrundelse. Det er fake FERC.",b:"Ja. Log B har konkrete rammer, en sammenligning, et nyt kriterium og en begrundelse, du selv har skrevet."};
