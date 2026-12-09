@@ -33,7 +33,11 @@
       mkt: { lines: ['Mål: flere faste', 'kunder til Brewhouse', 'Kriterie: målbar', 'effekt (ROMI)', 'Ikke: kun likes'],
         c1: ['Fordeling 1', 'sociale medier og influencere'], c2: ['Fordeling 2', 'events og smagsprøver'], cm: ['Fordeling 3', 'events + målrettede annoncer'],
         crit: [['Rammer målgruppen', '✓', '✓'], ['Målbar ROMI', '✓', '–'], ['Inden for budget', '–', '✓']], nc: 'CLV, ikke kun salg', ncWhy: 'målet er faste kunder, ikke ét køb',
-        commit: ['Valgt, fordi den', 'kan måles og giver', 'loyale kunder.'], what: 'et marketingbudget for Brewhouse' }
+        commit: ['Valgt, fordi den', 'kan måles og giver', 'loyale kunder.'], what: 'et marketingbudget for Brewhouse' },
+      kr: { lines: ['Mål: kortlægge en', 'kunderejse på hotel', 'Kriterie: bygger på', 'rigtige gæstesvar', 'Ikke: kun skabelonen'],
+        c1: ['Opgave 1', 'udfyld skabelon i grupper'], c2: ['Opgave 2', 'interview tre hotelgæster'], cm: ['Opgave 3', 'interview + følelseskurve'],
+        crit: [['Følger alle faser', '✓', '–'], ['Bruger rigtige data', '–', '✓'], ['Finder smertepunkt', '–', '✓']], nc: 'Konkret forslag', ncWhy: 'kortet skal føre til en forbedring',
+        commit: ['Valgt, fordi den', 'bygger på gæster', 'og ender i handling.'], what: 'et forløb om kunderejsen på serviceøkonom' }
     };
     let ex = EX.mkt;
 
