@@ -188,7 +188,7 @@ footer a{color:#fff}
 .lc details>*:not(summary){max-width:68ch}
 .mis{border-left:4px solid var(--coral);background:color-mix(in srgb,var(--coral) 10%,#fff);padding:10px 16px;margin:20px 0 14px}.mis p{margin:0}.mis .hand{font-size:24px;margin-bottom:4px}
 .duo .ai{margin:0}
-.defq{margin-top:32px}
+main>.defq{margin-top:32px;font-size:clamp(20px,2vw,24px);max-width:52ch;border-left:4px solid var(--viz);padding-left:18px}
 .seams{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
 .sm{padding:14px;display:flex;flex-direction:column;gap:6px;align-items:flex-start}.sm p{margin:0;font-size:15px}
 .sm.off{background:#fff;border:2px dashed var(--coral-ink)}.sm.off b{color:var(--coral-ink)}
