@@ -23,19 +23,269 @@
 <main>
 
 <h1>Teoretisk forankring</h1>
-<p class="lead">FERC er ikke en managementteknik trukket ned over undervisningen. Den genbruger strukturer, vi kender fra didaktikken.</p>
-<div class="tw"><table class="stack"><thead><tr><th>Tradition</th><th>Frame</th><th>Explore og Refine</th><th>Commit</th></tr></thead><tbody>
-<tr><td data-l="Tradition"><b>Dewey</b>: undersøgelsescyklussen</td><td data-l="Frame">Problemformulering, det trin Dewey anså for vigtigst og oftest sprunget over</td><td data-l="Explore og Refine">Løsningsforslag afprøves, og problem og løsning udvikler sig sammen</td><td data-l="Commit">En begrundet konklusion, man står inde for</td></tr>
-<tr><td data-l="Tradition"><b>Zimmerman</b>: selvreguleret læring</td><td data-l="Frame">Forberedelse og målsætning</td><td data-l="Explore og Refine">Monitorering og justering</td><td data-l="Commit">Refleksion, plus eksplicit ansvar</td></tr>
-</tbody></table></div>
-<div class="grid3" style="margin-top:24px">
-<div class="card"><h3>Vygotsky</h3><p>FERC er et stillads, der først er ydre (tjeklister, prompts, interface) og gradvist bliver den studerendes egen vane. Det modsatte af AI-støtte, der aldrig aftrappes.</p></div>
-<div class="card"><h3>Klafki og Biesta</h3><p>Problemformulering, kontekstuel dømmekraft og ansvarlig beslutning handler ikke kun om employability, men om autonomi og ansvarlig deltagelse.</p></div>
-<div class="card"><h3>Biggs</h3><p>Når bedømmelsen vægter dokumenteret proces, bliver mål, aktivitet og bedømmelse det samme set fra tre sider.</p></div>
-</div>
-<p class="prose" style="margin-top:24px">Pointen er enkel: Ustruktureret AI-brug fjerner netop de reguleringstrin, som læring kræver. FERC sætter trinnene ind igen som faste dele af arbejdsgangen.</p>
+<p class="lead">FERC er ikke en promptteknik. Det er en måde at holde den studerende i forfattersædet på, og den bygger på det, vi ved om, hvordan mennesker lærer.</p>
 
-<div class="src">Kilde: Center for Hybrid Intelligence (2026), <a href="https://hi-infinity.ai/hybrid-intelligence-in-education/">HI Education Manifesto</a>, Aarhus Universitet (<a href="https://hi-infinity.ai/wp-content/uploads/2026/11/2026-11-20-HI-education-Manifesto.pdf">PDF, 20. november 2026</a>).</div>
+<h2>Hvorfor teori nu?</h2>
+<p class="prose">Generativ AI kan få studerende til at se dygtigere ud, end de er. Tre studier, som HI-manifestet bygger på, viser mønsteret:</p>
+<div class="grid3">
+<div class="card"><p class="hand sage">Gevinsten forsvinder</p><p>Ustruktureret AI-støtte hæver præstationen, mens den står på. Når støtten fjernes, er gevinsten væk.</p><p class="note-small">Bastani m.fl. (2025)</p></div>
+<div class="card"><p class="hand sage">Metakognitiv dovenskab</p><p>Studerende overlader netop den overvågning og vurdering til AI, som varig læring kræver.</p><p class="note-small">Fan m.fl. (2025)</p></div>
+<div class="card"><p class="hand sage">Mindre kritisk tænkning</p><p>Hyppig AI-brug hænger sammen med mindre kritisk tænkning. Det er en sammenhæng, ikke et bevis for årsag.</p><p class="note-small">Gerlich (2025)</p></div>
+</div>
+<p class="prose" style="margin-top:24px">Det er ikke nok, at de studerende <em>ved</em>, at de bør være kritiske. Når svaret kommer flydende, sikkert og altid til rådighed, sker vurderingen ikke af sig selv. Den skal bygges ind i selve arbejdsgangen. Det er det, FERC gør, og resten af siden forklarer, hvorfor det virker efter hensigten.</p>
+
+<div class="paper case">
+<p class="who">Casen på denne side</p>
+<p class="prompt">Du skal planlægge et forløb på tre lektioner à 90 minutter om segmentering for et hold på 1. semester. Du bruger Copilot til at hjælpe dig.</p>
+<p style="margin:0 0 8px">Vi bruger den samme opgave hele vejen ned gennem siden, så du kun skal sætte dig ind i én case. Teorierne handler om læring, og de gælder både for dig, når du lærer at arbejde med AI, og for dine studerende. Under hvert kort står derfor også et greb, du kan bruge i din undervisning.</p>
+<p class="note-small" style="margin:0">Konstrueret eksempel.</p>
+</div>
+
+<h2>Overblik: tre traditioner, ét forløb</h2>
+<p class="prose">Hver række er en forskningstradition. Læs den vandret, og se, at de tre beskriver det samme forløb. Klik på en tradition for at springe til forklaringen.</p>
+<div class="tframe">
+<p class="tlab"><b>Hvorfor?</b> <a href="#formaal">Klafki og Biesta</a>: dømmekraft, selvbestemmelse og ansvar over for tidens nøgleproblem</p>
+<div class="tw"><table class="tfig stack">
+<thead><tr><th><span class="sr">Tradition</span></th><th><span class="chip h">Frame</span></th><th><span class="chip">Explore</span></th><th><span class="chip">Refine</span></th><th><span class="chip h">Commit</span></th></tr></thead>
+<tbody>
+<tr class="r1"><th scope="row"><a href="#dewey">Dewey</a><span>undersøgelse</span></th><td data-l="Frame">Formulér problemet</td><td data-l="Explore">Find mulige løsninger</td><td data-l="Refine">Afprøv. Problem og løsning udvikles sammen</td><td data-l="Commit">Begrundet konklusion, man står inde for</td></tr>
+<tr class="r2"><th scope="row"><a href="#zimmerman">Zimmerman</a><span>selvregulering</span></th><td data-l="Frame">Forbered: mål og plan</td><td data-l="Explore">Udfør: brug strategier</td><td data-l="Refine">Overvåg og justér</td><td data-l="Commit">Reflektér og tag ansvar</td></tr>
+<tr class="r3"><th scope="row"><a href="#oprindelse">Kreativitets&shy;forskning</a><span>problemløsning</span></th><td data-l="Frame">Find det rigtige problem</td><td data-l="Explore">Spred ud, før du snævrer ind</td><td data-l="Refine">Lad vurderingen ændre søgningen</td><td data-l="Commit">Luk bevidst</td></tr>
+</tbody></table></div>
+<div class="vyg"><a href="#vygotsky">Vygotsky</a><div class="vline" aria-hidden="true"></div><div class="vtxt"><span>Stilladset er ydre: skabelon, tjekliste, FERC-bot</span><span>… og bliver en indre vane</span></div></div>
+<p class="tlab"><b>Bedømmelse:</b> <a href="#biggs">Biggs</a>: mål, aktivitet og bedømmelse er alle observerbar FERC-adfærd</p>
+</div>
+<p class="prose" style="margin-top:20px">Det er ikke et tilfælde, men pointen. FERC blev udviklet ud fra kreativitets- og designforskning og viste sig bagefter at gentage de strukturer, som et århundredes læringsteori kalder nødvendige for varig læring.</p>
+
+<h2 id="oprindelse">Hvor FERC kommer fra</h2>
+<article class="paper lc">
+<p class="ks"><span class="hand">Kort sagt</span> FERC er ikke udledt af didaktikken, men af forskning i, hvordan mennesker løser åbne problemer godt. At den passer så præcist til læringsteorien, er et argument for den.</p>
+<h4>I forløbet</h4>
+<p>Uden Frame skriver du »Lav et undervisningsforløb om segmentering« og får et pænt, gennemarbejdet forløb. AI'en har valgt niveauet, tiden og hvilken teori der skal med. Med Frame bestemmer du først, hvad forløbet skal kunne, og beder derefter om flere reelt forskellige skitser.</p>
+<details><summary>Forskningen bag de fire faser og den typiske misforståelse</summary>
+<h4>Fire funktioner, som gode problemløsere udfører</h4>
+<ul>
+<li><b>Frame: at finde problemet.</b> Kvaliteten af en løsning afhænger meget af, hvordan problemet blev formuleret (Getzels &amp; Csikszentmihalyi, 1976; Reiter-Palmon &amp; Robinson, 2009).</li>
+<li><b>Explore: at sprede sig, før man snævrer ind.</b> Gode idéer kommer, når man først skaber flere reelt forskellige muligheder (Finke, 1996; Nijstad m.fl., 2010).</li>
+<li><b>Refine: at lade vurderingen ændre søgningen.</b> Vurderingen skal ikke kun pudse ét produkt, men ændre det, man leder efter (Kleinmintz m.fl., 2019).</li>
+<li><b>Commit: at lukke bevidst</b> og tage ansvar for valget.</li>
+</ul>
+<h4>To-alternativ-reglen</h4>
+<p>Mennesker vurderer bedre ved at sammenligne end i absolutte termer (Hsee, 1996). Ét flydende AI-svar forankrer dømmekraften. To konkurrerende svar gør vurderingen til et valg, og at vælge kan trænes. Se <a href="ferc.html">To-alternativ-reglen</a> på FERC-siden.</p>
+<h4>Double FERC</h4>
+<p>Double FERC er Double Diamond-modellen fra designfaget: én cyklus til at finde det rigtige problem, én til at finde den rigtige løsning.</p>
+<div class="mis"><p class="hand">Typisk misforståelse</p><p><b>»FERC er en promptteknik.«</b> Den opstår, fordi de fleste AI-kurser handler om at skrive bedre prompts. Men promptteknik forbedrer ét svar. FERC styrer forløbet: hvem der formulerer problemet, hvordan vurderingen ændrer næste runde, og hvornår man stopper.</p></div>
+<p class="note-small">Kilde: HI Education Manifesto, afsnit 3.1, og FERC-paperet (Sherson m.fl., 2026).</p>
+</details>
+</article>
+
+<h2>Tre læringsteorier, der peger samme vej</h2>
+<p class="prose">Manifestet forankrer FERC i tre traditioner. Hver af dem får øje på noget forskelligt i den samme opgave.</p>
+
+<article class="paper lc" id="dewey">
+<h3 class="lt">Dewey: læring som undersøgelse</h3>
+<p class="ks"><span class="hand">Kort sagt</span> Man lærer ved at gøre en uklar situation til et klart problem og derefter arbejde sig frem til en konklusion, man kan stå inde for. Det vigtigste og oftest oversprungne trin er det første.</p>
+<h4>I forløbet</h4>
+<div class="tw"><table class="stack">
+<thead><tr><th>Fase</th><th>Uden FERC</th><th>Med FERC</th></tr></thead>
+<tbody>
+<tr><td data-l="Fase"><b>Frame</b></td><td data-l="Uden FERC">»Lav et undervisningsforløb om segmentering.«</td><td data-l="Med FERC">»Tre lektioner à 90 minutter på 1. semester. Læringsmålene er fra studieordningen. Holdet har ikke haft markedsanalyse før. Ingen ny teori ud over STP.«</td></tr>
+<tr><td data-l="Fase"><b>Explore</b></td><td data-l="Uden FERC">Ét færdigt forløb.</td><td data-l="Med FERC">AI foreslår fire forløbsskitser: casebaseret, flipped classroom, workshop og en blanding.</td></tr>
+<tr><td data-l="Fase"><b>Refine</b></td><td data-l="Uden FERC">»Gør det mere engagerende.«</td><td data-l="Med FERC">Du vurderer skitserne mod holdet, tiden og prøveformen og opdager, at det svære ikke er at forklare STP, men at holdet skal øve sig i at begrunde valget af målgruppe. Problemet skærpes. Casen og workshoppen flettes i en ny runde.</td></tr>
+<tr><td data-l="Fase"><b>Commit</b></td><td data-l="Uden FERC">AI'ens plan kopieres ind i Itslearning.</td><td data-l="Med FERC">Du lægger planen i Itslearning med en note: »Valgt, fordi … Fravalgt flipped classroom, fordi …«</td></tr>
+</tbody></table></div>
+<p class="note-small">Konstrueret eksempel.</p>
+<details><summary>Teorien, grebet og den typiske misforståelse</summary>
+<h4>Teorien</h4>
+<p>For John Dewey er læring hverken at få viden overført eller at opdage på egen hånd. Det er en disciplineret undersøgelse: Noget føles uklart (»den følte vanskelighed«). Man gør det til et problem, udtænker mulige løsninger, ræsonnerer og afprøver. Til sidst når man en <em>begrundet påstand</em>, som man tager ansvar for.</p>
+<h4>Det betyder for FERC</h4>
+<p>Faserne svarer næsten én til én til Deweys trin. Frame er problemformuleringen, Explore de mulige løsninger, Refine afprøvningen, hvor problem og løsning ændrer sig sammen, og Commit den begrundede konklusion. Med generativ AI er det blevet ubesværet at springe første trin over. FERC gør det obligatorisk.</p>
+<h4>I din undervisning</h4>
+<p>Lad de studerende aflevere deres Frame, før de må bruge AI. Fem linjer er nok: Hvad vil jeg finde ud af, for hvem, og hvad handler det ikke om?</p>
+<div class="mis"><p class="hand">Typisk misforståelse</p><p><b>»Frame er bare at skrive en god prompt.«</b> Nej, Frame er at beslutte, hvad problemet er. Det kan ske uden AI og bør ofte gøre det.</p></div>
+<p class="note-small">Primærkilde: Dewey, J. (1933). <i>How we think</i>. D.C. Heath.</p>
+</details>
+</article>
+
+<article class="paper lc" id="vygotsky">
+<h3 class="lt">Vygotsky: et stillads, der skal fjernes igen</h3>
+<p class="ks"><span class="hand">Kort sagt</span> Støtte hjælper kun læringen, hvis den gradvist trækkes tilbage. Ustruktureret AI er et stillads, der aldrig tages ned.</p>
+<h4>I forløbet: dit eget stillads</h4>
+<div class="tw"><table class="stack">
+<thead><tr><th>Gang</th><th>Stilladset</th></tr></thead>
+<tbody>
+<tr><td data-l="Gang"><b>1. forløb</b></td><td data-l="Stilladset">Du bruger en skabelon med fire felter og skriver dine valg ned for hver fase.</td></tr>
+<tr><td data-l="Gang"><b>2. forløb</b></td><td data-l="Stilladset">Kun de fire spørgsmål fra FERC-figuren. Ingen skabelon.</td></tr>
+<tr><td data-l="Gang"><b>3. forløb</b></td><td data-l="Stilladset">Ingen hjælp. Bagefter noterer du, hvor du ændrede AI'ens forslag mest.</td></tr>
+<tr><td data-l="Gang"><b>Senere</b></td><td data-l="Stilladset">Det er en vane. Du lægger mærke til det, hvis du springer Frame over.</td></tr>
+</tbody></table></div>
+<p class="note-small">Vores forslag til en aftrapning, ikke en plan fra kilderne.</p>
+<details><summary>Teorien, grebet og den typiske misforståelse</summary>
+<h4>Teorien</h4>
+<p>For Lev Vygotsky er redskaber og sprog med til at forme vores tænkning. AI er sådan et kulturelt redskab, og spørgsmålet er, om det skaber udvikling eller afhængighed. <em>Stilladsering</em> (Wood, Bruner &amp; Ross, 1976) er støtte, der passer til det, den lærende næsten kan selv (zonen for nærmeste udvikling), og som trækkes tilbage, efterhånden som kompetencen vokser.</p>
+<h4>Det betyder for FERC</h4>
+<p>Ustruktureret AI-brug er stilladsering, der aldrig aftrappes. Den erstatter kompetencen i stedet for at opbygge den. FERC vender det om: det er ikke AI'en, der er stilladset, men arbejdsgangen. Den starter som noget ydre (skabeloner, tjeklister, en FERC-bot) og bliver gradvist den studerendes egen vane: rammesæt først, kræv alternativer, sammenlign, beslut selv.</p>
+<h4>I din undervisning</h4>
+<p>Planlæg, hvornår støtten skal fjernes, før du indfører den. Spørg dig selv: Hvad skal de studerende kunne uden skabelonen næste semester? En mulig aftrapning:</p>
+<ul>
+<li><b>1. semester:</b> skabelon med fire felter og en beslutningslog for hver fase.</li>
+<li><b>2. semester:</b> kun de fire spørgsmål fra FERC-figuren.</li>
+<li><b>3. semester:</b> ingen hjælp undervejs. Den studerende peger selv på tre afgørende bidrag i AI-samtalen.</li>
+<li><b>4. semester:</b> kun mundtligt forsvar: »Forklar, hvordan dette afsnit blev til.«</li>
+</ul>
+<div class="mis"><p class="hand">Typisk misforståelse</p><p><b>»En AI-tutor er et godt stillads.«</b> Kun hvis den aftrappes. Et stillads, der aldrig fjernes, er en krykke.</p></div>
+<p class="note-small">Primærkilder: Vygotsky, L. S. (1978). <i>Mind in society</i>. Harvard University Press. Wood, D., Bruner, J. &amp; Ross, G. (1976). The role of tutoring in problem solving.</p>
+</details>
+</article>
+
+<article class="paper lc" id="zimmerman">
+<h3 class="lt">Zimmerman: selvreguleret læring</h3>
+<p class="ks"><span class="hand">Kort sagt</span> Dygtige lærende planlægger, overvåger sig selv undervejs og reflekterer bagefter. Ustruktureret AI fjerner netop de tre ting.</p>
+<h4>I forløbet</h4>
+<div class="grid2 duo">
+<div><p class="who">Refine er overvågning</p><p class="ai">»Workshoppen bruger 45 minutter på teori, men holdet har brug for øvetid. Jeg beder om to versioner, hvor teorien fylder under 20 minutter.«</p></div>
+<div><p class="who">Commit er refleksion</p><p class="ai">»Hvad ændrede jeg mest i AI'ens forslag? Og hvad lærte jeg om, hvad jeg egentlig ville med forløbet?«</p></div>
+</div>
+<details><summary>Teorien, grebet og den typiske misforståelse</summary>
+<h4>Teorien</h4>
+<p>Barry Zimmerman beskriver selvreguleret læring som en cyklus i tre faser: <em>forberedelse</em> (sætte mål, vælge strategi), <em>udførelse</em> (overvåge sin forståelse og justere) og <em>selvrefleksion</em> (vurdere resultatet og forklare, hvorfor det gik, som det gik). Senere forskning har udvidet modellen til grupper (Järvelä &amp; Hadwin, 2013) og til samarbejde mellem menneske og AI (Järvelä m.fl., 2025).</p>
+<h4>Det betyder for FERC</h4>
+<p>Frame er forberedelsen, løkken mellem Explore og Refine er overvågning og justering, og Commit er refleksionen, med et tillæg, der er afgørende med AI: et udtrykkeligt ansvar. Det forklarer de tre studier øverst på siden. Ustruktureret AI fjerner de reguleringstrin, læringen sker i, og derfor forsvinder gevinsten, når AI'en fjernes. FERC sætter trinnene ind igen som faste dele af arbejdet.</p>
+<h4>I din undervisning</h4>
+<p>Stil ét spørgsmål pr. fase, som de studerende besvarer skriftligt:</p>
+<ul>
+<li><b>Frame:</b> Hvad er målet, og hvordan ved jeg, at jeg har nået det?</li>
+<li><b>Explore:</b> Er alternativerne reelt forskellige?</li>
+<li><b>Refine:</b> Hvad har jeg lært om, hvad jeg vil have?</li>
+<li><b>Commit:</b> Hvad står jeg inde for, og hvad fravalgte jeg?</li>
+</ul>
+<div class="mis"><p class="hand">Typisk misforståelse</p><p><b>»Mine studerende ved godt, at de skal være kritiske over for AI.«</b> At vide det er ikke det samme som at gøre det. Viden om AI giver ikke i sig selv evnen til at regulere sin egen læring.</p></div>
+<p class="note-small">Primærkilde: Zimmerman, B. J. (2002). Becoming a self-regulated learner. <i>Theory Into Practice</i>, 41(2), 64–70.</p>
+</details>
+</article>
+
+<p class="defq">Set fra Zimmerman er FERC et stillads for selvregulering. Set fra Dewey er det en undersøgelsesdisciplin. Set fra Vygotsky er det et redskab, der kan blive ens eget. De tre beskrivelser peger på den samme struktur.</p>
+<p class="note-small">Kilde: HI Education Manifesto, afsnit 3.2.</p>
+
+<h2 id="modstand">Læring kræver modstand</h2>
+<article class="paper lc">
+<p class="ks"><span class="hand">Kort sagt</span> Det besvær, AI fjerner (at formulere, skrive udkast, sammenligne, beslutte), er ikke spild. Det er dér, læringen sker. FERC lægger besværet de rigtige steder.</p>
+<h3>Eksempel: DTU, differentialgeometri</h3>
+<p>Studerende skal forklare Gaussisk krumning til en værkfører, der skal afgøre, om en sadelformet tagskærm kan bukkes af plane plader. Hvor AI må bruges, er lagt fast på forhånd:</p>
+<div class="seams">
+<div class="sm off"><span class="chip h">Frame</span><b>Uden AI</b><p>Kortlæg, hvad du og værkføreren ved, og hvad værkføreren skal beslutte. Skriv ét hovedbudskab.</p></div>
+<div class="sm on"><span class="chip">Explore</span><b>Med AI</b><p>AI foreslår tre kommunikationsstrategier. Bedøm dem fra 0 til 5, og vælg to.</p></div>
+<div class="sm on"><span class="chip">Refine</span><b>Med AI</b><p>Test dem på en AI-simuleret værkfører, og tilføj det, kun du ved om værkføreren.</p></div>
+<div class="sm off"><span class="chip h">Commit</span><b>Uden AI</b><p>Argumentér i fem linjer for den bedste strategi, og sig, hvad du fravalgte.</p></div>
+</div>
+<p class="hand" style="margin-top:16px">AI kan regne krumningen ud. Den studerende skal vide, hvem der træffer en anden beslutning på grund af den.</p>
+<details><summary>Teorien, grebet og den typiske misforståelse</summary>
+<h4>Teorien</h4>
+<p>At læring kræver modstand, er et fund, uddannelsesforskningen gang på gang genopdager: Deweys følte vanskelighed, <em>ønskværdige vanskeligheder</em> (Bjork &amp; Bjork, 2011), <em>produktiv fejl</em> (Kapur, 2016) og fundet om, at læring især sker, når et flydende forløb går i stå (VanLehn m.fl., 2003). Generativ AI fjerner modstanden uden at skelne.</p>
+<h4>Sømme</h4>
+<p>Manifestet bruger begrebet <em>sømme</em> fra designforskningen: steder i et forløb, hvor AI's grænser og overgangen fra maskine til menneske gøres synlige med vilje i stedet for at blive glattet ud. En søm er et dømmekraftspunkt, der er gjort til en fast del af opgaven. I DTU-eksemplet er sømmene overgangene mellem »uden AI« og »med AI«.</p>
+<h4>Review-horisonten</h4>
+<p>Arbejdshukommelsen kan kun rumme få nye elementer ad gangen (Sweller, 1988). Når AI leverer tre færdige lektionsplaner med materialer i ét svar, bliver vurderingen til skimning, og AI'ens valg glider ind som dine egne. At bryde forløbet ned i læringsmål, forløbsstruktur, den enkelte lektion og materialer holder hver vurdering inden for det, du kan overskue. Se <a href="ferc.html">Human Review Horizon</a> på FERC-siden. Koblingen til Sweller er vores, ikke manifestets.</p>
+<h4>I din undervisning</h4>
+<p>Markér i din næste opgave, hvilke trin der skal være uden AI, og hvorfor.</p>
+<div class="mis"><p class="hand">Typisk misforståelse</p><p><b>»Friktion betyder at gøre det besværligt at bruge AI.«</b> Nej, friktionen skal sigtes. Den lægges præcis dér, hvor den tænkning, du vil træne, foregår. Alt andet må gerne gå hurtigt.</p></div>
+<p class="note-small">Kilder: HI Education Manifesto, afsnit 4.4 og 5.1. DTU-casen (01237 Differentialgeometri og parametrisk design) er fra oplægget ved HI Education Kick-off, 25. november 2026, med tak til Steen Schyum Markvorsen og Kurt Nielsen.</p>
+</details>
+</article>
+
+<h2 id="formaal">Hvad er uddannelse til?</h2>
+<article class="paper lc">
+<h3 class="lt">Klafki og Biesta: dannelse og dømmekraft</h3>
+<p class="ks"><span class="hand">Kort sagt</span> FERC træner ikke bare medarbejdere. Evnen til at formulere problemer, vurdere og stå inde for en beslutning er også det, dannelsestraditionen altid har kaldt målet.</p>
+<h4>Når en kollega spørger: »Er det ikke bare jobtræning?«</h4>
+<p>Så er svaret: Det er både og, og det er netop pointen. De evner, AI-økonomien efterspørger (problemformulering, kontekstuel dømmekraft og ansvarlige beslutninger), er de samme, som dannelsen altid har haft som mål. Men kun hvis arbejdsformen gør dømmekraft nødvendig. Ukritisk AI-brug tjener hverken beskæftigelse eller dannelse.</p>
+<details><summary>Teorien, et eksempel og den typiske misforståelse</summary>
+<h4>Biesta: tre formål med uddannelse</h4>
+<p>Gert Biesta skelner mellem <em>kvalifikation</em> (viden og færdigheder), <em>socialisering</em> (at blive en del af et fag og en praksis) og <em>subjektivering</em> (at blive en selvstændig person, der kan dømme og handle selv). AI ryster alle tre på én gang. Kvalifikationerne flytter sig mod dømmekraft, faglige praksisser bliver omlagt, og når man overlader tænkningen til flydende systemer, svækkes den selvstændige dømmekraft, som subjektiveringen handler om.</p>
+<h4>Klafki: tidens nøgleproblemer</h4>
+<p>Wolfgang Klafki så målet med almendannelse som evnen til <em>selvbestemmelse, medbestemmelse og solidaritet</em>. Den dannes gennem arbejdet med tidens <em>epokale nøgleproblemer</em>, og AI er et sådant problem.</p>
+<h4>Eksempel: redesign en arbejdsgang</h4>
+<p>Studerende vælger en arbejdsgang, for eksempel klagebehandling, prisfastsættelse eller kampagneplanlægning, og redesigner den. Hvilke dele er forudsigelse, som AI kan tage? Hvilke kræver menneskelig dømmekraft og ansvar? Opgaven er erhvervsrettet, men den træner også det, Klafki kalder medbestemmelse: de studerende tager stilling til, hvordan fremtidens arbejde skal fordeles.</p>
+<div class="mis"><p class="hand">Typisk misforståelse</p><p><b>»Dannelse og employability er modsætninger.«</b> I AI-omstillingen trækker de i samme retning, så længe arbejdsformen kræver dømmekraft.</p></div>
+<p class="note-small">Kilde: HI Education Manifesto, afsnit 1, 4.4 og 5.5. Primærkilder: Biesta, G. (2009). Good education in an age of measurement. Klafki, W. (2000). Didaktik analysis as the core of preparation of instruction.</p>
+</details>
+</article>
+
+<h2 id="biggs">Fra teori til bedømmelse</h2>
+<article class="paper lc">
+<h3 class="lt">Biggs og kognitiv mesterlære</h3>
+<p class="ks"><span class="hand">Kort sagt</span> Når læringsmålet er dømmekraft, skal aktiviteten træne dømmekraft, og bedømmelsen skal se på dømmekraft. Med FERC kan man se den.</p>
+<h4>I forløbet</h4>
+<p>Da du vurderede de fire skitser mod prøveformen i Refine, brugte du konstruktiv linjeføring som kriterium. Den skitse, der var sjovest, var ikke nødvendigvis den, der trænede det, holdet skal bedømmes på.</p>
+<div class="tw"><table class="stack">
+<thead><tr><th>Læringsmål</th><th>Aktivitet</th><th>Bedømmelse</th></tr></thead>
+<tbody><tr><td data-l="Læringsmål">Den studerende kan segmentere et marked og begrunde valget af målgruppe.</td><td data-l="Aktivitet">Grupperne segmenterer en case og forsvarer deres målgruppe over for en anden gruppe.</td><td data-l="Bedømmelse">Den interne prøve spørger, hvorfor netop den målgruppe blev valgt, ikke kun hvilke segmenter der findes.</td></tr></tbody>
+</table></div>
+<p class="note-small">Konstrueret eksempel.</p>
+<details><summary>Teorien, når de studerende selv bruger FERC, og den typiske misforståelse</summary>
+<h4>Teorien</h4>
+<p>John Biggs' <em>konstruktive linjeføring</em> siger, at læringsmål, undervisningsaktivitet og bedømmelse skal hænge sammen. Med FERC bliver de tre det samme set fra tre sider: målet er observerbar FERC-adfærd, aktiviteten er FERC-opgaver, og bedømmelsen ser på den dokumenterede proces. Det følger også logikken i <em>kognitiv mesterlære</em> (Collins, Brown &amp; Newman, 1989): ekspertens tænkning gøres synlig, så den kan vises, vejledes og gradvist overlades til den lærende.</p>
+<p>Det er vigtigere end før, fordi produktet ikke længere afslører, hvem der har tænkt. Processen gør.</p>
+<h4>Når de studerende selv bruger FERC</h4>
+<p>Så skal læringsmålet beskrive dømmekraft og ikke en udført opgave. Et eksempel, bygget på manifestets mønster:</p>
+<div class="tw"><table class="stack">
+<thead><tr><th>Før</th><th>Efter</th></tr></thead>
+<tbody><tr><td data-l="Før">Den studerende kan udarbejde en markedsføringsplan.</td><td data-l="Efter">Den studerende kan vurdere to AI-genererede markedsføringsplaner mod virksomhedens mål, begrunde valg og fravalg og stå inde for den endelige plan.</td></tr></tbody>
+</table></div>
+<p>Processen kan bedømmes på tre måder, som kom frem i oplægget ved HI Education Kick-off:</p>
+<ol>
+<li><b>Tre afgørende bidrag.</b> Den studerende markerer tre steder i FERC-tråden, hvor de formede processen, og forklarer, hvorfor bidraget gjorde en forskel.</li>
+<li><b>Beslutningslog.</b> For hvert trin: Hvilke muligheder gav AI, hvad valgte jeg, og hvorfor? En til to sætninger.</li>
+<li><b>Fem minutters mundtligt forsvar.</b> Underviseren peger på et tilfældigt afsnit. Den studerende forklarer dets rolle, og hvordan formuleringen opstod.</li>
+</ol>
+<h4>I din undervisning</h4>
+<p>De nye mål kan ofte formuleres som delmængder af de eksisterende læringsmål. Sådan gjorde DTU, så kursusbeskrivelsen kunne forblive uændret.</p>
+<div class="mis"><p class="hand">Typisk misforståelse</p><p><b>»Vi bedømmer, om de har brugt FERC-ordene.«</b> Det kan snydes (se næste afsnit). Bedøm indholdet i hver fase: Var der reelle kriterier, reelt forskellige alternativer og en begrundet beslutning?</p></div>
+<p class="note-small">Kilder: HI Education Manifesto, afsnit 3.3 og 5.6, og oplægget ved HI Education Kick-off, 25. november 2026. Primærkilder: Biggs, J. (1996). Enhancing teaching through constructive alignment. <i>Higher Education</i>, 32(3), 347–364. Collins, A., Brown, J. S. &amp; Newman, S. E. (1989). Cognitive apprenticeship.</p>
+</details>
+</article>
+
+<h2>Hvad teorien ikke lover</h2>
+<p class="prose">Teorien forklarer, hvorfor FERC burde virke. Den beviser ikke, at den gør. Manifestet er selv tydeligt om tre grænser:</p>
+<div class="grid3">
+<div class="card"><h3>FERC garanterer ikke tænkning</h3><p>Man kan gå gennem alle fire faser og stadig overtage AI'ens problemformulering, kriterier og stoppunkt. Forskerne bag FERC-botten så, at prompts, der kun efterlignede fasernes sprog, fik høje scorer. Se <a href="ferc.html">Ægte eller fake FERC?</a></p></div>
+<div class="card"><h3>FERC er til opgaver med mange gode svar</h3><p>Faktaopslag og ren tilegnelse af viden kræver kildekritik, ikke hele cyklussen. At kunne skelne mellem de to slags opgaver er i sig selv noget, de studerende skal lære.</p></div>
+<div class="card"><h3>Den systematiske evaluering mangler</h3><p>Manifestet beskriver de første erfaringer som designbaseret forskning i rigtige undervisningsforløb, ikke som effektmålinger.</p></div>
+</div>
+<p class="prose" style="margin-top:24px">FERC ligger bevidst mellem to yderpunkter: passiv svarsøgning, der overlader alt til AI, og fuld sokratisk vejledning, der er for krævende at gennemføre i stor skala. Nok struktur til at holde den studerende i forfattersædet, let nok til at bruge i hverdagen.</p>
+
+<h2>Prøv selv: hvilken linse?</h2>
+<p class="prose">Fem udsagn fra underviserens noter efter forløbet om segmentering. Vælg for hvert udsagn den teori, der forklarer det bedst. Tryk derefter på knappen for at se vores bud.</p>
+<div class="paper sort">
+<ul id="lens"></ul>
+<div class="row" style="margin-top:16px"><button class="btn" id="lcheck">Vis vores bud</button><button class="btn ghost" id="lreset">Start forfra</button><span id="lscore" aria-live="polite"></span></div>
+</div>
+<div class="paper" style="margin-top:24px">
+<p class="who">Et sidste spørgsmål</p>
+<p class="draft" style="margin-bottom:12px">En studerende på 4. semester udfylder stadig FERC-skabelonen ord for ord og går i stå uden den. Hvad ville Vygotsky sige?</p>
+<div class="filters row" role="group" aria-label="Svarmuligheder" id="hinge">
+<button aria-pressed="false" data-v="a">Godt, de følger metoden</button>
+<button aria-pressed="false" data-v="b">Stilladset er ikke blevet aftrappet</button>
+<button aria-pressed="false" data-v="c">De skal have en bedre skabelon</button>
+</div>
+<p id="hfb" aria-live="polite" style="margin:14px 0 0"></p>
+</div>
+<script>
+{
+const L={de:"Dewey",vy:"Vygotsky",zi:"Zimmerman",bi:"Biggs",kr:"Kreativitetsforskning"};
+const S=[["»Før jeg åbnede Copilot, skrev jeg ned, hvad forløbet ikke skulle handle om.«","de","Problemformulering før løsning."],["»Første gang brugte jeg skabelonen med de fire felter. Nu gør jeg det bare.«","vy","Stilladset er aftrappet og blevet en vane."],["»Efter anden runde kunne jeg se, at mit kriterium var forkert, så jeg ændrede det.«","zi","Overvågning og justering undervejs."],["»Jeg vurderede skitserne mod prøveformen, ikke kun mod hvad der virkede sjovest.«","bi","Mål, aktivitet og bedømmelse skal hænge sammen."],["»Jeg bad om fire skitser, for den første lød bare overbevisende.«","kr","Sammenligning er lettere end absolut vurdering (Hsee)."]];
+const ul=document.getElementById('lens'),pick={};
+ul.innerHTML=S.map((s,i)=>`<li><span class="q">${s[0]}</span><span class="filters opts" role="group" aria-label="Hvilken teori?">${Object.keys(L).map(k=>`<button aria-pressed="false" data-i="${i}" data-v="${k}">${L[k]}</button>`).join('')}</span><span class="verdict" id="lv${i}"></span></li>`).join('');
+ul.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;pick[b.dataset.i]=b.dataset.v;b.parentNode.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b))});
+document.getElementById('lcheck').addEventListener('click',()=>{let ok=0;S.forEach((s,i)=>{const r=pick[i]===s[1];if(r)ok++;document.getElementById('lv'+i).textContent=(pick[i]?(r?'Enig. ':'Vores bud er '+L[s[1]]+'. '):'Vores bud: '+L[s[1]]+'. ')+s[2]});document.getElementById('lscore').textContent=`Du var enig med os i ${ok} af ${S.length} udsagn.`});
+document.getElementById('lreset').addEventListener('click',()=>{for(const k in pick)delete pick[k];ul.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed','false'));ul.querySelectorAll('.verdict').forEach(x=>x.textContent='');document.getElementById('lscore').textContent=''});
+const H={a:"Ikke helt. At følge skabelonen er fint i starten, men efter fire semestre burde den være blevet en vane.",b:"Ja. Støtten er blevet permanent og har erstattet kompetencen i stedet for at opbygge den.",c:"Nej. Problemet er ikke skabelonen, men at den aldrig er blevet fjernet."};
+const hg=document.getElementById('hinge');
+hg.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;hg.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));document.getElementById('hfb').textContent=H[b.dataset.v]});
+}
+</script>
+
+<div class="src">Kilder: Center for Hybrid Intelligence (2026), <a href="https://hi-infinity.ai/hybrid-intelligence-in-education/">HI Education Manifesto</a>, Aarhus Universitet (<a href="https://hi-infinity.ai/wp-content/uploads/2026/11/2026-11-20-HI-education-Manifesto.pdf">PDF, 20. november 2026</a>), især afsnit 2.2, 3, 4.4 og 5. Sherson m.fl. (2026), oplæg ved HI Education Kick-off, 25. november 2026. Sherson m.fl. (2026), Operationalizing Human Authorship in AI Systems, HHAI 2026, doi <a href="https://doi.org/10.3233/FAIA260554">10.3233/FAIA260554</a>. Studierne af Bastani m.fl. (2025), Fan m.fl. (2025) og Gerlich (2025) er gengivet efter manifestet. Primærværkerne står under hver teori.</div>
 <nav class="next" aria-label="Sidenavigation"><a href="laes-mere.html">Forrige: Læs mere</a><a href="kilder.html">Næste: Kilder</a></nav>
 </main>
 <footer><div class="in">Et site for undervisere på EA Dania om FERC-modellen. FERC er udviklet af Jacob Sherson m.fl., <a href="https://hi-infinity.ai/ferc/">Center for Hybrid Intelligence, Aarhus Universitet</a>. Tekst og eksempler på siden er skrevet til undervisningsbrug.</div></footer>
