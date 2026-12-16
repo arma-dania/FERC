@@ -134,3 +134,6 @@ body.d-lock{overflow:hidden}
 .d-ov .d-jump{grid-template-columns:repeat(4,1fr);gap:16px}
 .d-ov .d-jump button{font-size:16px;color:#b9bdc0}
 @media(max-width:820px){.d-jump-page{grid-template-columns:repeat(6,1fr)}}
+/* fem principper på én slide */
+.d-pr5{gap:20px 48px}.d-pr5 .d-pr-top{grid-column:1/-1;background:#EEF3EE;border-radius:6px;padding:14px 20px}
+.d-pr5 p{font-size:20px}.d-pr5 b{font-size:25px}.d-pr5 .pn{font-size:52px}.d-pr5 .d-quote{font-size:30px;padding:16px 24px}
