@@ -142,4 +142,4 @@ body.d-lock{overflow:hidden}
 .d-site .d-card{padding:18px 30px 20px}
 .d-site .d-card h3.hand{font-family:var(--hand);font-weight:600;font-size:44px;line-height:1;margin:0 0 8px;color:var(--ink)}
 .d-site ul{margin:0;padding-left:24px;font-size:23px;line-height:1.45}
-.d-urlbar{margin:22px 0 0;background:var(--sage);color:#fff;border-radius:6px;padding:16px 30px;font-family:var(--sans);font-weight:600;font-size:34px;letter-spacing:.01em;text-align:center}
+.d-urlbar{margin:22px 0 0;background:#fff;border:3px solid var(--sage);color:var(--sage);border-radius:6px;padding:16px 30px;font-family:var(--sans);font-weight:600;font-size:34px;letter-spacing:.01em;text-align:center}
