@@ -204,3 +204,8 @@ main>.defq{margin-top:32px;font-size:clamp(20px,2vw,24px);max-width:52ch;border-
 .scale-steps{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;font-size:15px;color:var(--muted)}
 .scale-steps b{display:block;font-family:var(--serif);font-size:17px;color:var(--ink);margin-bottom:2px}
 @media(max-width:760px){.scale-steps{grid-template-columns:minmax(0,1fr)}}
+/* tekst og kort side om side, så bred skærm udnyttes */
+.duo{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:clamp(24px,4vw,48px);align-items:start}
+.duo>div>p:last-child,.grid2>p{margin:0}
+@media(max-width:860px){.duo{grid-template-columns:minmax(0,1fr)}}
+p,li{text-wrap:pretty}
