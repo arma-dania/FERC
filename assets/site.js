@@ -9,4 +9,8 @@
     g.querySelectorAll('[data-go]').forEach(x=>x.addEventListener('click',()=>{const i=btns.findIndex(y=>y.dataset.t===g.dataset.cur)+(+x.dataset.go);if(btns[i])show(btns[i].dataset.t)}));
     show(btns[0].dataset.t);
   });
+  // links ud af sitet åbner i en ny fane
+  const ext=a=>{if(a.href&&/^https?:$/.test(a.protocol)&&a.host!==location.host){a.target='_blank';a.rel='noopener'}};
+  document.querySelectorAll('a[href]').forEach(ext);
+  document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a[href]');if(a)ext(a)},true);
 }
