@@ -101,11 +101,11 @@ th{font-family:var(--serif);font-weight:600;background:#f3f2ef}
 @media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{border:0;padding:3px 0}.stack td::before{content:attr(data-l);display:block;font-weight:600;font-size:13px;color:var(--muted)}}
 
 /* trappe */
-.stairs{margin-bottom:12px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-items:end;gap:8px}
+.stairs{margin-bottom:12px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-items:stretch;gap:8px}
 .step{background:#fff;border-top:4px solid var(--rule);padding:12px}
 .step b{font-family:var(--serif);font-size:20px;display:block}
 .step q{display:block;font-size:14px;color:var(--muted);quotes:none}
-@media(max-width:760px){.stairs{grid-template-columns:minmax(0,1fr)}.step{min-height:0!important}}
+@media(max-width:760px){.stairs{grid-template-columns:minmax(0,1fr)}.step{min-height:0!important;margin-top:0!important}}
 
 /* stepper */
 .tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
