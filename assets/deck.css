@@ -94,7 +94,7 @@
 .d-exa{display:grid;grid-template-columns:1fr 1.45fr 1.25fr 1fr;gap:20px;position:relative;padding-bottom:100px}
 .d-exa .c{display:flex;flex-direction:column;gap:12px}
 .d-exa .ch{display:block;padding:8px 18px;border-radius:6px;font-family:var(--serif);font-weight:600;font-size:28px}
-.d-exa .ch.h{background:var(--coral)}.d-exa .ch.a{background:#fff;border:3px solid var(--sage);color:var(--sage);padding:5px 15px}
+.d-exa .ch.h{background:var(--coral)}.d-exa .ch.a{background:#fff;border:3px solid var(--viz);color:var(--viz);padding:5px 15px}
 .d-exa .w{font-size:16px;font-weight:600;color:#6b6f72}
 .d-exa .cr{list-style:none;margin:0;padding:0;font-size:20px;line-height:1.3}
 .d-exa .cr li{padding:4px 0 4px 30px;position:relative}
@@ -142,4 +142,4 @@ body.d-lock{overflow:hidden}
 .d-site .d-card{padding:18px 30px 20px}
 .d-site .d-card h3.hand{font-family:var(--hand);font-weight:600;font-size:44px;line-height:1;margin:0 0 8px;color:var(--ink)}
 .d-site ul{margin:0;padding-left:24px;font-size:23px;line-height:1.45}
-.d-urlbar{margin:22px 0 0;background:#fff;border:3px solid var(--sage);color:var(--sage);border-radius:6px;padding:16px 30px;font-family:var(--sans);font-weight:600;font-size:34px;letter-spacing:.01em;text-align:center}
+.d-urlbar{margin:22px 0 0;background:#fff;border:3px solid var(--viz);color:var(--viz);border-radius:6px;padding:16px 30px;font-family:var(--sans);font-weight:600;font-size:34px;letter-spacing:.01em;text-align:center}
